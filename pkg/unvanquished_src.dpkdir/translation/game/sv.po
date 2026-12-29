@@ -8,14 +8,17 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-29 08:09+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
+"unvanquished/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: ui/alien_build.rml:126 ui/human_build.rml:127
 msgid "Build"
@@ -479,7 +482,7 @@ msgstr ""
 
 #: ui/hud_human.rml:268
 msgid "Credits"
-msgstr ""
+msgstr "Medverkande"
 
 #: ui/human_buy.rml:209 ui/options_player.rml:77
 msgid "Weapons"
@@ -605,19 +608,19 @@ msgstr ""
 
 #: ui/menu_ingame.rml:37
 msgid "Host menu"
-msgstr ""
+msgstr "Värdmeny"
 
 #: ui/menu_ingame.rml:39 ui/server_setup.rml:8
 msgid "Server setup"
-msgstr ""
+msgstr "Serverinställningar"
 
 #: ui/menu_ingame.rml:41
 msgid "Stop server"
-msgstr ""
+msgstr "Stoppa server"
 
 #: ui/menu_ingame.rml:43
 msgid "Pause server"
-msgstr ""
+msgstr "Pausa server"
 
 #: ui/menu_ingame.rml:45 ui/options_bots.rml:8
 msgid "Bots"
@@ -625,11 +628,11 @@ msgstr ""
 
 #: ui/menu_ingame.rml:49 ui/menu_main.rml:27
 msgid "Main menu"
-msgstr ""
+msgstr "Huvudmeny"
 
 #: ui/menu_ingame.rml:51 ui/menu_main.rml:28
 msgid "Server listings"
-msgstr ""
+msgstr "Serverlistor"
 
 #: ui/menu_ingame.rml:52 ui/menu_main.rml:30 ui/server_create.rml:39
 msgid "Start local/LAN game"
@@ -637,7 +640,7 @@ msgstr ""
 
 #: ui/menu_ingame.rml:53 ui/menu_main.rml:32 ui/options.rml:9
 msgid "Options"
-msgstr ""
+msgstr "Alternativ"
 
 #: ui/menu_ingame.rml:54 ui/menu_main.rml:35
 msgid "Gameplay guide"
@@ -645,7 +648,7 @@ msgstr ""
 
 #: ui/menu_ingame.rml:57 ui/menu_main.rml:37
 msgid "Quit game"
-msgstr ""
+msgstr "Avsluta spelet"
 
 #: ui/menu_ingame.rml:59 ui/menu_main.rml:41
 msgid "Beta"
@@ -731,7 +734,7 @@ msgstr ""
 #: ui/options_ui.rml:147 ui/options_ui.rml:177 ui/options_ui.rml:191
 #: ui/server_setup.rml:73
 msgid "reset"
-msgstr ""
+msgstr "återställ"
 
 #: ui/options_fov.rml:40 ui/server_setup.rml:366
 msgid "Mantis"
@@ -759,7 +762,7 @@ msgstr ""
 
 #: ui/options_fov.rml:76 ui/options_fov.rml:87
 msgid "Disabled"
-msgstr ""
+msgstr "Inaktiverad"
 
 #: ui/options_fov.rml:77 ui/options_fov.rml:88
 msgid "Mild"
@@ -788,12 +791,12 @@ msgstr ""
 
 #: ui/options_graphics.rml:20 ui/options.rml:15
 msgid "Graphics"
-msgstr ""
+msgstr "Grafik"
 
 #: ui/options_graphics.rml:23 ui/options_graphics.rml:25 ui/options_keys.rml:12
 #: ui/server_setup.rml:162
 msgid "Presets"
-msgstr ""
+msgstr "Förinställningar"
 
 #: ui/options_graphics.rml:27
 msgid "Ultra"
@@ -801,7 +804,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:28
 msgid "Everything enabled."
-msgstr ""
+msgstr "Allt aktiverat."
 
 #: ui/options_graphics.rml:31 ui/options_graphics.rml:302
 #: ui/options_graphics.rml:419 ui/options_graphics.rml:427
@@ -810,7 +813,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:32
 msgid "Special effects, large textures…"
-msgstr ""
+msgstr "Specialeffekter, stora texturer …"
 
 #: ui/options_graphics.rml:35
 msgid "Medium"
@@ -818,7 +821,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:36
 msgid "Dynamic lights, surface details, good textures…"
-msgstr ""
+msgstr "Dynamiskt ljus, ytdetaljer, bra texturer …"
 
 #: ui/options_graphics.rml:39 ui/options_graphics.rml:300
 #: ui/options_graphics.rml:420 ui/options_graphics.rml:429
@@ -828,6 +831,7 @@ msgstr ""
 #: ui/options_graphics.rml:40
 msgid "The fastest preset that doesn't make the game look ugly."
 msgstr ""
+"Den snabbaste förinställningen som fortfarande ger spelet ett bra utseende."
 
 #: ui/options_graphics.rml:43
 msgid ""
@@ -842,6 +846,7 @@ msgstr ""
 #: ui/options_graphics.rml:47
 msgid "Ugly textures and geometry, no sky, no particle bounce…"
 msgstr ""
+"Oansenliga texturer och geometri, ingen himmel, inga studsande partiklar …"
 
 #: ui/options_graphics.rml:48
 msgid "Only meant for very slow devices, as a last resort."
@@ -849,19 +854,19 @@ msgstr ""
 
 #: ui/options_graphics.rml:51 ui/options_graphics.rml:53
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: ui/options_graphics.rml:56
 msgid "Screen Resolution"
-msgstr ""
+msgstr "Skärmupplösning"
 
 #: ui/options_graphics.rml:60
 msgid "Borderless window"
-msgstr ""
+msgstr "Kantlöst fönster"
 
 #: ui/options_graphics.rml:64
 msgid "Fullscreen"
-msgstr ""
+msgstr "Helskärm"
 
 #: ui/options_graphics.rml:69 ui/options_graphics.rml:85
 #: ui/options_graphics.rml:430
@@ -893,7 +898,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:80
 msgid "Multisample anti-aliasing is preferred when both are enabled."
-msgstr ""
+msgstr "Kantutjämning med multisampling föredras när båda är aktiverade."
 
 #: ui/options_graphics.rml:92
 msgid "Multisample anti-aliasing (MSAA)"
@@ -918,11 +923,11 @@ msgstr ""
 #: ui/options_graphics.rml:328 ui/options_graphics.rml:366
 #: ui/options_graphics.rml:394
 msgid "Apply now"
-msgstr ""
+msgstr "Verkställ nu"
 
 #: ui/options_graphics.rml:107 ui/options_graphics.rml:109
 msgid "Brightness"
-msgstr ""
+msgstr "Ljusstyrka"
 
 #: ui/options_graphics.rml:111
 msgid "Exposure"
@@ -930,7 +935,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:112
 msgid "World brightness level."
-msgstr ""
+msgstr "Världens ljusstyrka."
 
 #: ui/options_graphics.rml:115 ui/options_graphics.rml:125
 #: ui/options_graphics.rml:313 ui/options_graphics.rml:440
@@ -944,7 +949,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:121
 msgid "Ugly method for increasing brightness."
-msgstr ""
+msgstr "Grov metod för att öka ljusstyrkan."
 
 #: ui/options_graphics.rml:121
 msgid "Obsolete."
@@ -952,7 +957,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:122
 msgid "Consider resetting and using exposure instead."
-msgstr ""
+msgstr "Överväg att återställa och använda exponering i stället."
 
 #: ui/options_graphics.rml:129 ui/options_graphics.rml:133
 msgid "Tone mapping"
@@ -1054,7 +1059,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:186
 msgid "Textures"
-msgstr ""
+msgstr "Texturer"
 
 #: ui/options_graphics.rml:188 ui/options_graphics.rml:372
 #: ui/server_setup.rml:13
@@ -1103,11 +1108,11 @@ msgstr ""
 
 #: ui/options_graphics.rml:208
 msgid "Menu image size limit"
-msgstr ""
+msgstr "Storleksgräns för menybilder"
 
 #: ui/options_graphics.rml:209
 msgid "Limit menu image size to save on memory."
-msgstr ""
+msgstr "Begränsa menybildernas storlek för att spara minne."
 
 #: ui/options_graphics.rml:214
 msgid "High-precision rendering"
@@ -1119,7 +1124,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:219
 msgid "Use bindless textures if possible"
-msgstr ""
+msgstr "Använd texturer utan bindning om möjligt"
 
 #: ui/options_graphics.rml:221
 msgid ""
@@ -1170,7 +1175,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:242
 msgid "Texture scaling filter"
-msgstr ""
+msgstr "Filter för texturskalning"
 
 #: ui/options_graphics.rml:250 ui/options_graphics.rml:252
 msgid "Materials"
@@ -1198,7 +1203,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:266
 msgid "Light direction based on baked textures."
-msgstr ""
+msgstr "Ljusriktning baserad på förberäknade texturer."
 
 #: ui/options_graphics.rml:269
 msgid "Relief mapping"
@@ -1252,7 +1257,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:305 ui/options_graphics.rml:422
 msgid "Quality"
-msgstr ""
+msgstr "Kvalitet"
 
 #: ui/options_graphics.rml:306
 msgid ""
@@ -1381,7 +1386,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:403
 msgid "disabled"
-msgstr ""
+msgstr "inaktiverad"
 
 #: ui/options_graphics.rml:404
 msgid "All structures"
@@ -1449,7 +1454,7 @@ msgstr ""
 
 #: ui/options_keys.rml:9
 msgid "Press Escape to cancel changing a key binding."
-msgstr ""
+msgstr "Tryck på Escape för att avbryta ändringen av tangentbindningen."
 
 #: ui/options_keys.rml:16
 msgid ""
@@ -1472,7 +1477,7 @@ msgstr ""
 
 #: ui/options_keys.rml:29
 msgid "Does not work in menus yet,<br />&nbsp;Experimental."
-msgstr ""
+msgstr "Fungerar inte i menyer ännu,<br />&nbsp;Experimentellt."
 
 #: ui/options_keys.rml:33
 msgid "Move"
@@ -1650,7 +1655,7 @@ msgstr ""
 
 #: ui/options_keys.rml:195
 msgid "Mouse look:"
-msgstr ""
+msgstr "Musblick:"
 
 #: ui/options_keys.rml:199
 msgid "Centerview:"
@@ -1674,19 +1679,19 @@ msgstr ""
 
 #: ui/options_mouse.rml:14
 msgid "Behavior of vertical mouse movement."
-msgstr ""
+msgstr "Beteende vid vertikala musrörelser."
 
 #: ui/options_mouse.rml:17
 msgid "Mouse sensitivity"
-msgstr ""
+msgstr "Muskänslighet"
 
 #: ui/options_mouse.rml:25
 msgid "Mouse filter"
-msgstr ""
+msgstr "Musfilter"
 
 #: ui/options_mouse.rml:27
 msgid "Smooth out sudden mouse movements."
-msgstr ""
+msgstr "Jämna ut plötsliga musrörelser."
 
 #: ui/options_mouse.rml:30
 msgid "Free look"
@@ -1844,7 +1849,7 @@ msgstr ""
 
 #: ui/options_player.rml:216
 msgid "Display hints for key bindings on-screen."
-msgstr ""
+msgstr "Visa tips om tangentbindningar på skärmen."
 
 #: ui/options_player.rml:220
 msgid "Show only team chat"
@@ -1860,7 +1865,7 @@ msgstr ""
 
 #: ui/options.rml:21 ui/options_sound.rml:7
 msgid "Sound"
-msgstr ""
+msgstr "Ljud"
 
 #: ui/options.rml:23
 msgid "User interface and HUD"
@@ -1868,7 +1873,7 @@ msgstr ""
 
 #: ui/options_sound.rml:9
 msgid "Global volume"
-msgstr ""
+msgstr "Huvudvolym"
 
 #: ui/options_sound.rml:17
 msgid "Music"
@@ -1888,7 +1893,7 @@ msgstr ""
 
 #: ui/options_sound.rml:28
 msgid "Pitch-shift effect when moving from or toward a sound."
-msgstr ""
+msgstr "Tonhöjdsförskjutning när du rör dig från eller mot ett ljud."
 
 #: ui/options_sound.rml:31
 msgid "OpenAL device"
@@ -1896,7 +1901,7 @@ msgstr ""
 
 #: ui/options_sound.rml:33
 msgid "Audio output device/card"
-msgstr ""
+msgstr "Enhet eller kort för ljudutmatning"
 
 #: ui/options_ui.rml:19
 msgid "User interface"
@@ -1908,7 +1913,7 @@ msgstr ""
 
 #: ui/options_ui.rml:24
 msgid "Language"
-msgstr ""
+msgstr "Språk"
 
 #: ui/options_ui.rml:28
 msgid "Real-time clock"
@@ -1958,7 +1963,7 @@ msgstr ""
 
 #: ui/options_ui.rml:55
 msgid "Time that information takes to get to the server and back."
-msgstr ""
+msgstr "Tiden det tar för information att nå servern och komma tillbaka."
 
 #: ui/options_ui.rml:58
 msgid "Show movement speed"
@@ -2143,11 +2148,11 @@ msgstr ""
 
 #: ui/options_welcome.rml:17
 msgid "You can change this at any time in the options."
-msgstr ""
+msgstr "Du kan ändra detta när som helst i alternativen."
 
 #: ui/options_welcome.rml:19
 msgid "What language do you want to use?"
-msgstr ""
+msgstr "Vilket språk vill du använda?"
 
 #: ui/options_welcome.rml:21
 msgid "Select Battlefield"
@@ -2155,7 +2160,7 @@ msgstr ""
 
 #: ui/server_browser.rml:37
 msgid "Server Listings"
-msgstr ""
+msgstr "Serverlistor"
 
 #: ui/server_browser.rml:39
 msgid "Internet"
@@ -2179,11 +2184,11 @@ msgstr ""
 
 #: ui/server_browser.rml:51 ui/server_browser.rml:68
 msgid "Connect"
-msgstr ""
+msgstr "Anslut"
 
 #: ui/server_browser.rml:52 ui/server_browser.rml:69
 msgid "Refresh"
-msgstr ""
+msgstr "Uppdatera"
 
 #: ui/server_browser.rml:56
 msgid "LAN"
@@ -2195,7 +2200,7 @@ msgstr ""
 
 #: ui/server_create.rml:48
 msgid "Password"
-msgstr ""
+msgstr "Lösenord"
 
 #: ui/server_create.rml:53
 msgid "Developer mode (enable cheats)"
@@ -2226,7 +2231,7 @@ msgstr ""
 
 #: ui/server_mismatch.rml:12
 msgid "Connect anyway"
-msgstr ""
+msgstr "Anslut ändå"
 
 #: ui/server_setup.rml:16
 msgid "Free funds frequency"
@@ -2580,15 +2585,15 @@ msgstr ""
 
 #: ui/shared/language_list.rml:4
 msgid "Some languages are not fully translated."
-msgstr ""
+msgstr "Vissa språk är inte fullständigt översatta."
 
 #: ui/shared/language_list.rml:24
 msgid "Change language"
-msgstr ""
+msgstr "Byt språk"
 
 #: ui/transition_connecting.rml:24 ui/transition_downloading.rml:56
 msgid "Disconnect"
-msgstr ""
+msgstr "Koppla från"
 
 #: ui/transition_downloading.rml:58
 msgid "Additional files are required. Please be patient while they download."
@@ -2600,7 +2605,7 @@ msgstr ""
 
 #: ui/transition_downloading.rml:60
 msgid "Download rate:"
-msgstr ""
+msgstr "Hämtningshastighet:"
 
 #: ui/transition_downloading.rml:61
 msgid "Size:"
@@ -4691,7 +4696,7 @@ msgstr[1] ""
 #: src/cgame/cg_rocket_draw.cpp:3227
 #, c-format
 msgid "Awaiting connection…%i"
-msgstr ""
+msgstr "Väntar på anslutning…%i"
 
 #: src/cgame/cg_rocket_draw.cpp:3231
 #, c-format
@@ -5106,7 +5111,7 @@ msgstr ""
 #: src/cgame/cg_servercmds.cpp:748
 #, c-format
 msgid "cgame: debug: no such menu %d"
-msgstr ""
+msgstr "cgame: felsökning: ingen sådan meny %d"
 
 #: src/cgame/cg_servercmds.cpp:851
 msgid "^1*DEAD*^*"
@@ -5189,7 +5194,7 @@ msgstr ""
 
 #: src/cgame/cg_tutorial.cpp:60
 msgid "Toggle Menu"
-msgstr ""
+msgstr "Växla meny"
 
 #: src/cgame/cg_tutorial.cpp:61
 msgid "Throw a grenade"
@@ -5449,7 +5454,7 @@ msgstr ""
 #: src/cgame/cg_tutorial.cpp:624
 #, c-format
 msgid "Press %s for the menu."
-msgstr ""
+msgstr "Tryck på %s för menyn."
 
 #: src/cgame/rocket/rocket_keys.cpp:364
 msgid "Unbound"
@@ -5477,7 +5482,7 @@ msgstr ""
 
 #: src/sgame/sg_bot.cpp:331
 msgid "$1$^* disconnected"
-msgstr ""
+msgstr "$1$^* frånkopplad"
 
 #: src/sgame/sg_bot_nav.cpp:160
 msgid "^1Bot navmesh generation failed!"
@@ -5517,7 +5522,7 @@ msgstr ""
 
 #: src/sgame/sg_client.cpp:1194
 msgid "$1$^* connected"
-msgstr ""
+msgstr "$1$^* ansluten"
 
 #: src/sgame/sg_client.cpp:1346
 msgid "$1$^* entered the game"
@@ -5565,7 +5570,7 @@ msgstr ""
 
 #: src/sgame/sg_main.cpp:2267
 msgid "Server: Game will auto-unpause in $1$ seconds"
-msgstr ""
+msgstr "Server: Spelet återupptas automatiskt om $1$ sekunder"
 
 #: src/sgame/sg_main.cpp:2286
 msgid "Server: The game has been unpaused automatically ($1$ minutes max)"
@@ -5641,11 +5646,11 @@ msgstr ""
 
 #: src/sgame/sg_votes.cpp:205 src/sgame/sg_votes.cpp:280
 msgid "$1$: map '$2$' could not be found on the server"
-msgstr ""
+msgstr "$1$: kartan ”$2$” kunde inte hittas på servern"
 
 #: src/sgame/sg_votes.cpp:242
 msgid "callvote: layout '$1$' could not be found on the server"
-msgstr ""
+msgstr "callvote: layouten ”$1$” kunde inte hittas på servern"
 
 #: src/sgame/sg_votes.cpp:271
 msgid "$1$: the next map is already set to '$2$'"
@@ -5705,7 +5710,7 @@ msgstr ""
 
 #: src/sgame/sg_votes.cpp:561
 msgid "'$1$' votes have been disabled"
-msgstr ""
+msgstr "Röster för ”$1$” har inaktiverats"
 
 #: src/sgame/sg_votes.cpp:582
 msgid "'$1$' votes are not allowed once $2$ minutes have passed"

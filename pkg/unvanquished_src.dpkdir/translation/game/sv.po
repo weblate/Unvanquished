@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-29 08:09+0000\n"
+"PO-Revision-Date: 2026-12-29 08:10+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -875,15 +875,15 @@ msgstr ""
 
 #: ui/options_graphics.rml:70
 msgid "Flexible Vsync"
-msgstr ""
+msgstr "Flexibel vertikal synkronisering"
 
 #: ui/options_graphics.rml:71
 msgid "Full Vsync"
-msgstr ""
+msgstr "Fullständig vertikal synkronisering"
 
 #: ui/options_graphics.rml:73
 msgid "Vsync"
-msgstr ""
+msgstr "Vertikal synkronisering"
 
 #: ui/options_graphics.rml:74
 msgid ""
@@ -917,6 +917,8 @@ msgstr ""
 #: ui/options_graphics.rml:99
 msgid "Smooth the edges using a fast but cheap filter, can blur some details."
 msgstr ""
+"Jämna ut kanterna med ett snabbt men enkelt filter. Vissa detaljer kan bli "
+"suddiga."
 
 #: ui/options_graphics.rml:103 ui/options_graphics.rml:182
 #: ui/options_graphics.rml:246 ui/options_graphics.rml:285
@@ -945,7 +947,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:120
 msgid "Gamma"
-msgstr ""
+msgstr "Gamma"
 
 #: ui/options_graphics.rml:121
 msgid "Ugly method for increasing brightness."
@@ -969,7 +971,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:137
 msgid "Lighting"
-msgstr ""
+msgstr "Belysning"
 
 #: ui/options_graphics.rml:139
 msgid "Lights"
@@ -985,7 +987,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:143
 msgid "Vertex lighting"
-msgstr ""
+msgstr "Vertexbelysning"
 
 #: ui/options_graphics.rml:143
 msgid "low, ugly"
@@ -993,7 +995,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:145
 msgid "Lighting system"
-msgstr ""
+msgstr "Belysningssystem"
 
 #: ui/options_graphics.rml:148
 msgid "Light styles"
@@ -1014,11 +1016,11 @@ msgstr ""
 
 #: ui/options_graphics.rml:158
 msgid "Half Lambert lighting"
-msgstr ""
+msgstr "Halv Lambert-belysning"
 
 #: ui/options_graphics.rml:160
 msgid "Non-physical lighting technique to make models less dark."
-msgstr ""
+msgstr "Icke-fysikalisk belysningsteknik som gör modeller mindre mörka."
 
 #: ui/options_graphics.rml:163
 msgid "sRGB conversion accuracy"
@@ -1026,7 +1028,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:165
 msgid "Disabling accuracy makes color conversions faster but less precise."
-msgstr ""
+msgstr "Lägre noggrannhet gör färgomvandlingar snabbare men mindre precisa."
 
 #: ui/options_graphics.rml:169
 msgid "Detect"
@@ -1055,7 +1057,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:179
 msgid "Shadows"
-msgstr ""
+msgstr "Skuggor"
 
 #: ui/options_graphics.rml:186
 msgid "Textures"
@@ -1100,11 +1102,11 @@ msgstr ""
 
 #: ui/options_graphics.rml:205
 msgid "No smaller than screen"
-msgstr ""
+msgstr "Inte mindre än skärmen"
 
 #: ui/options_graphics.rml:206
 msgid "No larger than screen"
-msgstr ""
+msgstr "Inte större än skärmen"
 
 #: ui/options_graphics.rml:208
 msgid "Menu image size limit"
@@ -1116,11 +1118,11 @@ msgstr "Begränsa menybildernas storlek för att spara minne."
 
 #: ui/options_graphics.rml:214
 msgid "High-precision rendering"
-msgstr ""
+msgstr "Rendering med hög precision"
 
 #: ui/options_graphics.rml:215
 msgid "Use high-precision pixel buffers, which reduce color banding."
-msgstr ""
+msgstr "Använd pixelbuffertar med hög precision för att minska färgbandning."
 
 #: ui/options_graphics.rml:219
 msgid "Use bindless textures if possible"
@@ -1195,7 +1197,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:261
 msgid "Simulates extra lighting detail on flat surfaces."
-msgstr ""
+msgstr "Simulerar extra ljusdetaljer på plana ytor."
 
 #: ui/options_graphics.rml:264
 msgid "Deluxe mapping"
@@ -1300,15 +1302,15 @@ msgstr ""
 
 #: ui/options_graphics.rml:338
 msgid "Makes bright areas on your screen glow."
-msgstr ""
+msgstr "Får ljusa områden på skärmen att lysa."
 
 #: ui/options_graphics.rml:341
 msgid "Color grading"
-msgstr ""
+msgstr "Färggradering"
 
 #: ui/options_graphics.rml:343
 msgid "Alter colors to create specific ambiences."
-msgstr ""
+msgstr "Ändra färger för att skapa särskilda stämningar."
 
 #: ui/options_graphics.rml:346
 msgid "Heat-haze"
@@ -1320,7 +1322,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:351
 msgid "Screen space ambient occlusion (SSAO)"
-msgstr ""
+msgstr "Omgivningsskuggning i skärmutrymmet (SSAO)"
 
 #: ui/options_graphics.rml:353
 msgid "Simulate dark corners."
@@ -1344,7 +1346,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:370
 msgid "Renderer"
-msgstr ""
+msgstr "Renderare"
 
 #: ui/options_graphics.rml:375
 msgid "Read-only depth buffer"
@@ -1450,7 +1452,7 @@ msgstr ""
 
 #: ui/options_keys.rml:7 ui/options.rml:17
 msgid "Key bindings"
-msgstr ""
+msgstr "Tangentbindningar"
 
 #: ui/options_keys.rml:9
 msgid "Press Escape to cancel changing a key binding."
@@ -1625,7 +1627,7 @@ msgstr ""
 
 #: ui/options_keys.rml:171
 msgid "Screenshot:"
-msgstr ""
+msgstr "Skärmbild:"
 
 #: ui/options_keys.rml:173
 msgid ""
@@ -1805,7 +1807,7 @@ msgstr ""
 
 #: ui/options_player.rml:26
 msgid "Colour codes and symbols"
-msgstr ""
+msgstr "Färgkoder och symboler"
 
 #: ui/options_player.rml:29
 msgid ""
@@ -1979,11 +1981,11 @@ msgstr ""
 
 #: ui/options_ui.rml:65
 msgid "Frames per second."
-msgstr ""
+msgstr "Bildrutor per sekund."
 
 #: ui/options_ui.rml:68
 msgid "Console colors"
-msgstr ""
+msgstr "Konsolfärger"
 
 #: ui/options_ui.rml:72 ui/options_ui.rml:151 ui/options_ui.rml:195
 msgid "Red:"
@@ -2144,7 +2146,7 @@ msgstr ""
 
 #: ui/options_welcome.rml:15
 msgid "Colours and symbols can be used."
-msgstr ""
+msgstr "Färger och symboler kan användas."
 
 #: ui/options_welcome.rml:17
 msgid "You can change this at any time in the options."

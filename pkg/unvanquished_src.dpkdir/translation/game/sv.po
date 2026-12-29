@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-29 08:10+0000\n"
+"PO-Revision-Date: 2026-12-29 08:11+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -676,7 +676,7 @@ msgstr ""
 
 #: ui/options_democracy.rml:20 ui/options_democracy.rml:29
 msgid "yes"
-msgstr ""
+msgstr "ja"
 
 #: ui/options_democracy.rml:21 ui/options_democracy.rml:30
 msgid "or"
@@ -684,7 +684,7 @@ msgstr ""
 
 #: ui/options_democracy.rml:23 ui/options_democracy.rml:32
 msgid "no"
-msgstr ""
+msgstr "nej"
 
 #: ui/options_democracy.rml:27
 msgid "Team vote:"
@@ -771,7 +771,7 @@ msgstr ""
 #: ui/options_fov.rml:78 ui/options_fov.rml:89
 #: src/cgame/cg_rocket_datasource.cpp:1514
 msgid "Default"
-msgstr ""
+msgstr "Standard"
 
 #: ui/options_fov.rml:79 ui/options_fov.rml:90
 msgid "Strong"
@@ -800,7 +800,7 @@ msgstr "Förinställningar"
 
 #: ui/options_graphics.rml:27
 msgid "Ultra"
-msgstr ""
+msgstr "Ultra"
 
 #: ui/options_graphics.rml:28
 msgid "Everything enabled."
@@ -809,7 +809,7 @@ msgstr "Allt aktiverat."
 #: ui/options_graphics.rml:31 ui/options_graphics.rml:302
 #: ui/options_graphics.rml:419 ui/options_graphics.rml:427
 msgid "High"
-msgstr ""
+msgstr "Hög"
 
 #: ui/options_graphics.rml:32
 msgid "Special effects, large textures…"
@@ -817,7 +817,7 @@ msgstr "Specialeffekter, stora texturer …"
 
 #: ui/options_graphics.rml:35
 msgid "Medium"
-msgstr ""
+msgstr "Medel"
 
 #: ui/options_graphics.rml:36
 msgid "Dynamic lights, surface details, good textures…"
@@ -826,7 +826,7 @@ msgstr "Dynamiskt ljus, ytdetaljer, bra texturer …"
 #: ui/options_graphics.rml:39 ui/options_graphics.rml:300
 #: ui/options_graphics.rml:420 ui/options_graphics.rml:429
 msgid "Low"
-msgstr ""
+msgstr "Låg"
 
 #: ui/options_graphics.rml:40
 msgid "The fastest preset that doesn't make the game look ugly."
@@ -991,7 +991,7 @@ msgstr "Vertexbelysning"
 
 #: ui/options_graphics.rml:143
 msgid "low, ugly"
-msgstr ""
+msgstr "låg, enkel"
 
 #: ui/options_graphics.rml:145
 msgid "Lighting system"
@@ -1048,7 +1048,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:176
 msgid "low"
-msgstr ""
+msgstr "låg"
 
 #: ui/options_graphics.rml:177 ui/options_graphics.rml:403
 #: ui/options_ui.rml:170
@@ -1070,7 +1070,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:191 ui/options_graphics.rml:204
 msgid "No limit"
-msgstr ""
+msgstr "Ingen gräns"
 
 #: ui/options_graphics.rml:192
 msgid "(ultra)"
@@ -1153,7 +1153,7 @@ msgstr ""
 #: ui/options_graphics.rml:232 ui/options_ui.rml:30
 #: src/cgame/cg_rocket_datasource.cpp:1551
 msgid "No"
-msgstr ""
+msgstr "Nej"
 
 #: ui/options_graphics.rml:234
 msgid "Anisotropic mip-mapping"
@@ -1255,7 +1255,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:303
 msgid "Very high"
-msgstr ""
+msgstr "Mycket hög"
 
 #: ui/options_graphics.rml:305 ui/options_graphics.rml:422
 msgid "Quality"
@@ -1559,7 +1559,7 @@ msgstr ""
 
 #: ui/options_keys.rml:107
 msgid "Chat/Vote"
-msgstr ""
+msgstr "Chatt/omröstning"
 
 #: ui/options_keys.rml:111
 msgid "Gesture:"
@@ -1879,7 +1879,7 @@ msgstr "Huvudvolym"
 
 #: ui/options_sound.rml:17
 msgid "Music"
-msgstr ""
+msgstr "Musik"
 
 #: ui/options_sound.rml:21
 msgid "Reverb intensity"
@@ -1943,7 +1943,7 @@ msgstr ""
 
 #: ui/options_ui.rml:42
 msgid "Console input persistence on map change"
-msgstr ""
+msgstr "Behåll konsolens inmatning vid kartbyte"
 
 #: ui/options_ui.rml:44
 msgid ""
@@ -1953,7 +1953,7 @@ msgstr ""
 
 #: ui/options_ui.rml:47
 msgid "Chat field auto-clear"
-msgstr ""
+msgstr "Rensa chattfältet automatiskt"
 
 #: ui/options_ui.rml:49
 msgid "Clear chat field when closed."
@@ -2102,7 +2102,7 @@ msgstr ""
 
 #: ui/options_ui.rml:142 ui/options_ui.rml:172
 msgid "Custom colour"
-msgstr ""
+msgstr "Anpassad färg"
 
 #: ui/options_ui.rml:147
 msgid "Crosshair colours"
@@ -2182,7 +2182,7 @@ msgstr ""
 
 #: ui/server_browser.rml:47 ui/server_browser.rml:64
 msgid "Ping"
-msgstr ""
+msgstr "Ping"
 
 #: ui/server_browser.rml:51 ui/server_browser.rml:68
 msgid "Connect"
@@ -4597,7 +4597,7 @@ msgstr ""
 #: src/cgame/cg_rocket_dataformatter.cpp:78
 #, c-format
 msgid "Custom: %dx%d"
-msgstr ""
+msgstr "Anpassad: %dx%d"
 
 #: src/cgame/cg_rocket_dataformatter.cpp:84
 #, c-format
@@ -4657,15 +4657,15 @@ msgstr ""
 
 #: src/cgame/cg_rocket_datasource.cpp:1551
 msgid "No."
-msgstr ""
+msgstr "Nej."
 
 #: src/cgame/cg_rocket_datasource.cpp:1552
 msgid "Yes"
-msgstr ""
+msgstr "Ja"
 
 #: src/cgame/cg_rocket_datasource.cpp:1552
 msgid "Yes."
-msgstr ""
+msgstr "Ja."
 
 #: src/cgame/cg_rocket_datasource.cpp:1553
 msgid "Flank"
@@ -4777,7 +4777,7 @@ msgstr ""
 
 #: src/cgame/cg_servercmds.cpp:477
 msgid "No free player slots"
-msgstr ""
+msgstr "Inga lediga spelarplatser"
 
 #: src/cgame/cg_servercmds.cpp:481
 msgid "You must wait until the warmup time is finished before joining a team."
@@ -5576,7 +5576,7 @@ msgstr "Server: Spelet återupptas automatiskt om $1$ sekunder"
 
 #: src/sgame/sg_main.cpp:2286
 msgid "Server: The game has been unpaused automatically ($1$ minutes max)"
-msgstr ""
+msgstr "Server: Spelet återupptogs automatiskt (högst $1$ minuter)"
 
 #: src/sgame/sg_main.cpp:2289
 msgid "The game has been unpaused!"

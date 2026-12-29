@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-29 08:11+0000\n"
+"PO-Revision-Date: 2026-12-29 08:27+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -894,7 +894,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:77
 msgid "Anti-aliasing"
-msgstr ""
+msgstr "Kantutjämning"
 
 #: ui/options_graphics.rml:80
 msgid "Multisample anti-aliasing is preferred when both are enabled."
@@ -902,7 +902,7 @@ msgstr "Kantutjämning med multisampling föredras när båda är aktiverade."
 
 #: ui/options_graphics.rml:92
 msgid "Multisample anti-aliasing (MSAA)"
-msgstr ""
+msgstr "Kantutjämning med multisampling (MSAA)"
 
 #: ui/options_graphics.rml:93
 msgid ""
@@ -912,7 +912,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:98
 msgid "Fast approximate anti-aliasing (FXAA)"
-msgstr ""
+msgstr "Snabb approximativ kantutjämning (FXAA)"
 
 #: ui/options_graphics.rml:99
 msgid "Smooth the edges using a fast but cheap filter, can blur some details."
@@ -933,7 +933,7 @@ msgstr "Ljusstyrka"
 
 #: ui/options_graphics.rml:111
 msgid "Exposure"
-msgstr ""
+msgstr "Exponering"
 
 #: ui/options_graphics.rml:112
 msgid "World brightness level."
@@ -968,6 +968,7 @@ msgstr ""
 #: ui/options_graphics.rml:130
 msgid "Manage dynamic range to alleviate washed-out or too-dark areas."
 msgstr ""
+"Hantera dynamiskt omfång för att mildra urblekta eller alltför mörka områden."
 
 #: ui/options_graphics.rml:137
 msgid "Lighting"
@@ -1003,11 +1004,11 @@ msgstr ""
 
 #: ui/options_graphics.rml:150
 msgid "Precomputed dynamic lights emitted by static map objects."
-msgstr ""
+msgstr "Förberäknat dynamiskt ljus från statiska kartobjekt."
 
 #: ui/options_graphics.rml:153
 msgid "Dynamic lights"
-msgstr ""
+msgstr "Dynamiskt ljus"
 
 #: ui/options_graphics.rml:155
 msgid ""
@@ -1157,7 +1158,7 @@ msgstr "Nej"
 
 #: ui/options_graphics.rml:234
 msgid "Anisotropic mip-mapping"
-msgstr ""
+msgstr "Anisotrop mipmappning"
 
 #: ui/options_graphics.rml:235
 msgid "Better interpretation of mip-maps on angled surfaces."
@@ -1294,7 +1295,7 @@ msgstr ""
 #: ui/options_graphics.rml:332 ui/options_graphics.rml:334
 #: ui/options_sound.rml:13
 msgid "Effects"
-msgstr ""
+msgstr "Effekter"
 
 #: ui/options_graphics.rml:336
 msgid "Bloom"
@@ -1342,7 +1343,7 @@ msgstr ""
 
 #: ui/options_graphics.rml:363
 msgid "Allow particles to bounce off surfaces."
-msgstr ""
+msgstr "Låt partiklar studsa mot ytor."
 
 #: ui/options_graphics.rml:370
 msgid "Renderer"
@@ -1350,7 +1351,7 @@ msgstr "Renderare"
 
 #: ui/options_graphics.rml:375
 msgid "Read-only depth buffer"
-msgstr ""
+msgstr "Skrivskyddad djupbuffert"
 
 #: ui/options_graphics.rml:377 ui/options_graphics.rml:379
 msgid "Material system"
@@ -1468,6 +1469,7 @@ msgstr ""
 msgid ""
 "One column shifted to the right,<br />keys will be adjusted to your layout."
 msgstr ""
+"En kolumn förskjuten åt höger,<br />tangenterna anpassas till din layout."
 
 #: ui/options_keys.rml:24
 msgid "Special binds for left-handed,<br />touchpad users."
@@ -1705,7 +1707,7 @@ msgstr ""
 
 #: ui/options_mouse.rml:35
 msgid "Circle menu mouse capture"
-msgstr ""
+msgstr "Fånga muspekaren i cirkelmenyn"
 
 #: ui/options_mouse.rml:37
 msgid "Circle menus (excluding Armoury menu) take mouse inputs"
@@ -1744,6 +1746,8 @@ msgstr ""
 #: ui/options_movements_cosmetic.rml:27 ui/options_movements_cosmetic.rml:32
 msgid "Tap key instead of hold key to activate."
 msgstr ""
+"Tryck kort på tangenten i stället för att hålla den nedtryckt för att "
+"aktivera."
 
 #: ui/options_movements_cosmetic.rml:30
 msgid "Sprint toggles"
@@ -1950,6 +1954,8 @@ msgid ""
 "Current console input will be restored the first time the console is opened "
 "after a new map is loaded."
 msgstr ""
+"Konsolens aktuella inmatning återställs första gången konsolen öppnas efter "
+"att en ny karta har lästs in."
 
 #: ui/options_ui.rml:47
 msgid "Chat field auto-clear"
@@ -1977,7 +1983,7 @@ msgstr ""
 
 #: ui/options_ui.rml:63
 msgid "Show FPS"
-msgstr ""
+msgstr "Visa bildrutor per sekund"
 
 #: ui/options_ui.rml:65
 msgid "Frames per second."
@@ -2098,7 +2104,7 @@ msgstr ""
 
 #: ui/options_ui.rml:141
 msgid "Image colour"
-msgstr ""
+msgstr "Bildfärg"
 
 #: ui/options_ui.rml:142 ui/options_ui.rml:172
 msgid "Custom colour"
@@ -2114,7 +2120,7 @@ msgstr ""
 
 #: ui/options_ui.rml:171
 msgid "Auto colour"
-msgstr ""
+msgstr "Automatisk färg"
 
 #: ui/options_ui.rml:177
 msgid "Crosshair outline scale"

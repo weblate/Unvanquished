@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-30 04:40+0000\n"
+"PO-Revision-Date: 2026-12-30 11:21+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -388,7 +388,7 @@ msgstr ""
 
 #: ui/help_gameplay.rml:115
 msgid "Under attack"
-msgstr "Under attack"
+msgstr "Under angrepp"
 
 #: ui/help_gameplay.rml:118
 msgid ""
@@ -661,7 +661,7 @@ msgstr "Titta på"
 
 #: ui/ingame_vsaymenu.rml:78
 msgid "Vsay"
-msgstr "Vsay"
+msgstr "Röstmeddelanden"
 
 #: ui/menu_ingame.rml:15 ui/menu_main.rml:18
 msgid ""
@@ -1398,7 +1398,7 @@ msgstr "Effekter"
 
 #: ui/options_graphics.rml:336
 msgid "Bloom"
-msgstr "Bloom"
+msgstr "Glödeffekt"
 
 #: ui/options_graphics.rml:338
 msgid "Makes bright areas on your screen glow."
@@ -4489,62 +4489,62 @@ msgstr ""
 #: src/cgame/cg_event.cpp:528
 msgctxt "male"
 msgid "%s%s ^*tried to invade %s%s%s^*'s personal space"
-msgstr ""
+msgstr "%s%s ^*försökte tränga sig in i det personliga utrymmet för %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:528
 msgctxt "female"
 msgid "%s%s ^*tried to invade %s%s%s^*'s personal space"
-msgstr ""
+msgstr "%s%s ^*försökte tränga sig in i det personliga utrymmet för %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:528
 msgctxt "neuter"
 msgid "%s%s ^*tried to invade %s%s%s^*'s personal space"
-msgstr ""
+msgstr "%s%s ^*försökte tränga sig in i det personliga utrymmet för %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:529
 msgctxt "male"
 msgid "%s%s ^*ended up in the void"
-msgstr ""
+msgstr "%s%s ^*hamnade i tomrummet"
 
 #: src/cgame/cg_event.cpp:529
 msgctxt "female"
 msgid "%s%s ^*ended up in the void"
-msgstr ""
+msgstr "%s%s ^*hamnade i tomrummet"
 
 #: src/cgame/cg_event.cpp:529
 msgctxt "neuter"
 msgid "%s%s ^*ended up in the void"
-msgstr ""
+msgstr "%s%s ^*hamnade i tomrummet"
 
 #: src/cgame/cg_event.cpp:533
 msgctxt "male"
 msgid "%s%s ^*felt %s%s%s^*'s authority"
-msgstr ""
+msgstr "%s%s ^*fick känna på auktoriteten hos %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:533
 msgctxt "female"
 msgid "%s%s ^*felt %s%s%s^*'s authority"
-msgstr ""
+msgstr "%s%s ^*fick känna på auktoriteten hos %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:533
 msgctxt "neuter"
 msgid "%s%s ^*felt %s%s%s^*'s authority"
-msgstr ""
+msgstr "%s%s ^*fick känna på auktoriteten hos %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:534
 msgctxt "male"
 msgid "%s%s ^*felt %s%s%s^*'s authority; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*fick känna på auktoriteten hos %s%s%s^*; %s%s%s^* hjälpte till"
 
 #: src/cgame/cg_event.cpp:534
 msgctxt "female"
 msgid "%s%s ^*felt %s%s%s^*'s authority; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*fick känna på auktoriteten hos %s%s%s^*; %s%s%s^* hjälpte till"
 
 #: src/cgame/cg_event.cpp:534
 msgctxt "neuter"
 msgid "%s%s ^*felt %s%s%s^*'s authority; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*fick känna på auktoriteten hos %s%s%s^*; %s%s%s^* hjälpte till"
 
 #: src/cgame/cg_event.cpp:538
 msgctxt "male"
@@ -4579,32 +4579,32 @@ msgstr ""
 #: src/cgame/cg_event.cpp:540
 msgctxt "male"
 msgid "%s%s ^*committed suicide"
-msgstr ""
+msgstr "%s%s ^*tog sitt liv"
 
 #: src/cgame/cg_event.cpp:540
 msgctxt "female"
 msgid "%s%s ^*committed suicide"
-msgstr ""
+msgstr "%s%s ^*tog sitt liv"
 
 #: src/cgame/cg_event.cpp:540
 msgctxt "neuter"
 msgid "%s%s ^*committed suicide"
-msgstr ""
+msgstr "%s%s ^*tog sitt liv"
 
 #: src/cgame/cg_event.cpp:579
 msgctxt "male"
 msgid "%s%s^* died"
-msgstr ""
+msgstr "%s%s^* dog"
 
 #: src/cgame/cg_event.cpp:579
 msgctxt "female"
 msgid "%s%s^* died"
-msgstr ""
+msgstr "%s%s^* dog"
 
 #: src/cgame/cg_event.cpp:579
 msgctxt "neuter"
 msgid "%s%s^* died"
-msgstr ""
+msgstr "%s%s^* dog"
 
 #: src/cgame/cg_consolecmds.cpp:128
 #, c-format
@@ -4618,11 +4618,11 @@ msgstr "Du dödade ^1LAGKAMRATEN^* %s"
 
 #: src/cgame/cg_event.cpp:1218
 msgid "The Overmind is under attack!"
-msgstr "Överintelligensen är under attack!"
+msgstr "Överintelligensen är under angrepp!"
 
 #: src/cgame/cg_event.cpp:1225
 msgid "The reactor is under attack!"
-msgstr "Reaktorn är under attack!"
+msgstr "Reaktorn är under angrepp!"
 
 #: src/cgame/cg_event.cpp:1240
 msgid "The Overmind is dying!"
@@ -4634,17 +4634,17 @@ msgstr "Reaktorn håller på att förstöras!"
 
 #: src/cgame/cg_event.cpp:1263 src/cgame/cg_event.cpp:1279
 msgid "Our base is under attack!"
-msgstr "Vår bas är under attack!"
+msgstr "Vår bas är under angrepp!"
 
 #: src/cgame/cg_event.cpp:1269
 #, c-format
 msgid "%s under attack – %s"
-msgstr ""
+msgstr "%s under angrepp – %s"
 
 #: src/cgame/cg_event.cpp:1273
 #, c-format
 msgid "%s under attack"
-msgstr ""
+msgstr "%s under angrepp"
 
 #: src/cgame/cg_main.cpp:473
 msgid "Calling home…"
@@ -4881,8 +4881,8 @@ msgstr "Inga återkomstplatser återstår"
 #, c-format
 msgid "There is %d spawn remaining"
 msgid_plural "There are %d spawns remaining"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Det finns %d startpunkt kvar"
+msgstr[1] "Det finns %d startpunkter kvar"
 
 #: src/cgame/cg_rocket_draw.cpp:3227
 #, c-format
@@ -5221,7 +5221,7 @@ msgstr "Okänt startföremål"
 
 #: src/cgame/cg_servercmds.cpp:655
 msgid "Starting item not allowed"
-msgstr ""
+msgstr "Startföremålet är inte tillåtet"
 
 #: src/cgame/cg_servercmds.cpp:661
 msgid ""
@@ -5262,24 +5262,30 @@ msgid ""
 "There is no room to evolve here. Move away from walls or other nearby "
 "objects and try again."
 msgstr ""
+"Det finns inte plats att utvecklas här. Flytta dig från väggar och andra "
+"föremål i närheten och försök igen."
 
 #: src/cgame/cg_servercmds.cpp:686
 msgid "There is no room to evolve here"
-msgstr ""
+msgstr "Det finns inte plats att utvecklas här"
 
 #: src/cgame/cg_servercmds.cpp:690
 msgid ""
 "This location is too close to the enemy to evolve. Move away from the "
 "enemy's presence and try again."
 msgstr ""
+"Platsen ligger för nära fienden för att du ska kunna utvecklas. Flytta dig "
+"bort från fienden och försök igen."
 
 #: src/cgame/cg_servercmds.cpp:692
 msgid "This location is too close to the enemy to evolve"
-msgstr ""
+msgstr "Platsen ligger för nära fienden för att du ska kunna utvecklas"
 
 #: src/cgame/cg_servercmds.cpp:696 src/cgame/cg_servercmds.cpp:697
 msgid "The Overmind is too far away to devolve."
 msgstr ""
+"Överintelligensen är för långt borta för att du ska kunna återgå till "
+"föregående form."
 
 #: src/cgame/cg_servercmds.cpp:701
 msgid ""
@@ -5319,12 +5325,12 @@ msgstr "Du kan inte återinträda som %s"
 #: src/cgame/cg_servercmds.cpp:738
 #, c-format
 msgid "The %s is not allowed"
-msgstr ""
+msgstr "%s är inte tillåtet"
 
 #: src/cgame/cg_servercmds.cpp:743
 #, c-format
 msgid "The %s has not been unlocked yet"
-msgstr ""
+msgstr "%s har inte låsts upp ännu"
 
 #: src/cgame/cg_servercmds.cpp:748
 #, c-format
@@ -5333,7 +5339,7 @@ msgstr "cgame: felsökning: ingen sådan meny %d"
 
 #: src/cgame/cg_servercmds.cpp:851
 msgid "^1*DEAD*^*"
-msgstr ""
+msgstr "^1*DÖD*^*"
 
 #: src/cgame/cg_servercmds.cpp:912
 #, c-format
@@ -5344,6 +5350,8 @@ msgstr "%sPrivat meddelande från: ^7%s"
 #, c-format
 msgid ">> to reply, say: '/m %d [your message]' or '/r [your message]' <<"
 msgstr ""
+">> svara genom att skriva '/m %d [ditt meddelande]' eller '/r [ditt "
+"meddelande]' <<"
 
 #: src/cgame/cg_servercmds.cpp:1390
 #, c-format
@@ -5352,7 +5360,7 @@ msgstr "Okänt klientkommando för spelet: %s"
 
 #: src/cgame/cg_tutorial.cpp:45
 msgid "Sprint"
-msgstr ""
+msgstr "Sprint"
 
 #: src/cgame/cg_tutorial.cpp:46
 msgid "Jump"
@@ -5384,7 +5392,7 @@ msgstr ""
 
 #: src/cgame/cg_tutorial.cpp:53
 msgid "Use Structure/Evolve"
-msgstr ""
+msgstr "Använd byggnad/utvecklas"
 
 #: src/cgame/cg_tutorial.cpp:54
 msgid "Deconstruct Structure"
@@ -5404,7 +5412,7 @@ msgstr "Lagchatt"
 
 #: src/cgame/cg_tutorial.cpp:58
 msgid "Bot tactic menu"
-msgstr ""
+msgstr "Taktikmeny för botar"
 
 #: src/cgame/cg_tutorial.cpp:59
 msgid "Toggle Console"
@@ -5486,7 +5494,7 @@ msgstr ""
 #: src/cgame/cg_tutorial.cpp:267
 #, c-format
 msgid "Press %s to walk on walls."
-msgstr ""
+msgstr "Tryck på %s för att gå på väggar."
 
 #: src/cgame/cg_tutorial.cpp:244
 msgid "Touch humans to damage them."
@@ -5514,7 +5522,7 @@ msgstr ""
 #: src/cgame/cg_tutorial.cpp:287
 #, c-format
 msgid "Hold down %s then touch a wall to wall jump."
-msgstr ""
+msgstr "Håll ned %s och rör sedan vid en vägg för att göra ett vägghopp."
 
 #: src/cgame/cg_tutorial.cpp:303
 #, c-format
@@ -5534,7 +5542,7 @@ msgstr ""
 #: src/cgame/cg_tutorial.cpp:344 src/cgame/cg_tutorial.cpp:597
 #, c-format
 msgid "Press %s to show the bot tactic menu."
-msgstr ""
+msgstr "Tryck på %s för att visa taktikmenyn för botar."
 
 #: src/cgame/cg_tutorial.cpp:352
 msgid "Find an Armoury, Drill or Reactor for more ammo."
@@ -5692,11 +5700,11 @@ msgstr "Frånkoppling om tio sekunder på grund av inaktivitet!"
 
 #: src/sgame/sg_bot.cpp:76
 msgid "^3Alien bot names:"
-msgstr ""
+msgstr "^3Namn på utomjordiska botar:"
 
 #: src/sgame/sg_bot.cpp:77
 msgid "^3Human bot names:"
-msgstr ""
+msgstr "^3Namn på mänskliga botar:"
 
 #: src/sgame/sg_bot.cpp:331
 msgid "$1$^* disconnected"
@@ -5773,7 +5781,7 @@ msgstr "1 minut återstår!"
 
 #: src/sgame/sg_main.cpp:2029
 msgid "Humans win"
-msgstr ""
+msgstr "Människorna vinner"
 
 #: src/sgame/sg_main.cpp:2043
 msgid "Aliens win"
@@ -5892,12 +5900,12 @@ msgstr "Fyll varje lag med botar upp till %d"
 #: src/sgame/sg_votes.cpp:380
 #, c-format
 msgid "Fill the human team with bots to %d"
-msgstr ""
+msgstr "Fyll människornas lag med botar till %d"
 
 #: src/sgame/sg_votes.cpp:402
 #, c-format
 msgid "Fill the alien team with bots to %d"
-msgstr ""
+msgstr "Fyll utomjordingarnas lag med botar till %d"
 
 #: src/sgame/sg_votes.cpp:477
 msgid "$1$: voting not allowed here"
@@ -6020,7 +6028,7 @@ msgstr "åskådare"
 
 #: src/shared/bg_misc.cpp:2492
 msgid "alien"
-msgstr "alien"
+msgstr "utomjording"
 
 #: src/shared/bg_misc.cpp:2497
 msgid "human"
@@ -6032,7 +6040,7 @@ msgstr "åskådare"
 
 #: src/shared/bg_misc.cpp:2512
 msgid "aliens"
-msgstr "aliens"
+msgstr "utomjordingar"
 
 #: src/shared/bg_misc.cpp:2517
 msgid "humans"

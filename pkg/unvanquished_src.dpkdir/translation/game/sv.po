@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-30 11:21+0000\n"
+"PO-Revision-Date: 2026-12-31 12:54+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -2650,7 +2650,7 @@ msgstr "Hastighetsfaktor för siktning (högre värde är långsammare)"
 
 #: ui/server_setup.rml:277 ui/server_setup.rml:363
 msgid "Individually"
-msgstr ""
+msgstr "Var för sig"
 
 #: ui/server_setup.rml:278
 msgid "Primary Weapons"
@@ -2670,7 +2670,7 @@ msgstr ""
 
 #: ui/server_setup.rml:319
 msgid "Armors"
-msgstr ""
+msgstr "Rustningar"
 
 #: ui/server_setup.rml:322
 msgid "whether bots buy Light Armour"
@@ -3580,32 +3580,32 @@ msgstr ""
 #: src/cgame/cg_event.cpp:360
 msgctxt "male"
 msgid "%s%s ^*saw the light"
-msgstr ""
+msgstr "%s%s ^*såg ljuset"
 
 #: src/cgame/cg_event.cpp:360
 msgctxt "female"
 msgid "%s%s ^*saw the light"
-msgstr ""
+msgstr "%s%s ^*såg ljuset"
 
 #: src/cgame/cg_event.cpp:360
 msgctxt "neuter"
 msgid "%s%s ^*saw the light"
-msgstr ""
+msgstr "%s%s ^*såg ljuset"
 
 #: src/cgame/cg_event.cpp:361
 msgctxt "male"
 msgid "%s%s ^*saw the light; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*såg ljuset, med hjälp av %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:361
 msgctxt "female"
 msgid "%s%s ^*saw the light; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*såg ljuset, med hjälp av %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:361
 msgctxt "neuter"
 msgid "%s%s ^*saw the light; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*såg ljuset, med hjälp av %s%s%s^*"
 
 #: src/cgame/cg_event.cpp:390
 msgctxt "male"
@@ -3925,17 +3925,17 @@ msgstr ""
 #: src/cgame/cg_event.cpp:439
 msgctxt "male"
 msgid "%s%s ^*was burned to death"
-msgstr ""
+msgstr "%s%s ^*brändes till döds"
 
 #: src/cgame/cg_event.cpp:439
 msgctxt "female"
 msgid "%s%s ^*was burned to death"
-msgstr ""
+msgstr "%s%s ^*brändes till döds"
 
 #: src/cgame/cg_event.cpp:439
 msgctxt "neuter"
 msgid "%s%s ^*was burned to death"
-msgstr ""
+msgstr "%s%s ^*brändes till döds"
 
 #: src/cgame/cg_event.cpp:443
 msgctxt "male"
@@ -4549,32 +4549,32 @@ msgstr "%s%s ^*fick känna på auktoriteten hos %s%s%s^*; %s%s%s^* hjälpte till
 #: src/cgame/cg_event.cpp:538
 msgctxt "male"
 msgid "%s%s ^*was killed by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*dödades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:538
 msgctxt "female"
 msgid "%s%s ^*was killed by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*dödades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:538
 msgctxt "neuter"
 msgid "%s%s ^*was killed by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*dödades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:539
 msgctxt "male"
 msgid "%s%s ^*was killed by %s%s%s^* and %s%s%s"
-msgstr ""
+msgstr "%s%s ^*dödades av %s%s%s^* och %s%s%s"
 
 #: src/cgame/cg_event.cpp:539
 msgctxt "female"
 msgid "%s%s ^*was killed by %s%s%s^* and %s%s%s"
-msgstr ""
+msgstr "%s%s ^*dödades av %s%s%s^* och %s%s%s"
 
 #: src/cgame/cg_event.cpp:539
 msgctxt "neuter"
 msgid "%s%s ^*was killed by %s%s%s^* and %s%s%s"
-msgstr ""
+msgstr "%s%s ^*dödades av %s%s%s^* och %s%s%s"
 
 #: src/cgame/cg_event.cpp:540
 msgctxt "male"
@@ -5195,11 +5195,11 @@ msgstr ""
 
 #: src/cgame/cg_servercmds.cpp:635
 msgid "There is not enough room here to change armour."
-msgstr ""
+msgstr "Det finns inte tillräckligt med utrymme för att byta rustning här."
 
 #: src/cgame/cg_servercmds.cpp:636
 msgid "Not enough room here to change armour."
-msgstr ""
+msgstr "För lite utrymme för att byta rustning här."
 
 #: src/cgame/cg_servercmds.cpp:640
 msgid ""
@@ -5228,34 +5228,40 @@ msgid ""
 "There is no Overmind. An Overmind must be built before any other structure "
 "can be placed."
 msgstr ""
+"Det finns ingen överintelligens. En överintelligens måste byggas innan andra "
+"strukturer kan placeras."
 
 #: src/cgame/cg_servercmds.cpp:663 src/cgame/cg_servercmds.cpp:703
 msgid "There is no Overmind"
-msgstr ""
+msgstr "Det finns ingen överintelligens"
 
 #: src/cgame/cg_servercmds.cpp:667
 msgid ""
 "There can only be one Overmind. Deconstruct the existing one if you wish to "
 "move it."
 msgstr ""
+"Det kan bara finnas en överintelligens. Demontera den befintliga om du vill "
+"flytta den."
 
 #: src/cgame/cg_servercmds.cpp:669
 msgid "There can only be one Overmind"
-msgstr ""
+msgstr "Det kan bara finnas en överintelligens"
 
 #: src/cgame/cg_servercmds.cpp:674
 msgid "Your team cannot have any more leeches"
-msgstr ""
+msgstr "Ditt lag kan inte ha fler leech"
 
 #: src/cgame/cg_servercmds.cpp:678
 msgid ""
 "The Overmind cannot control any more structures. Deconstruct existing "
 "structures to build more."
 msgstr ""
+"Överintelligensen kan inte styra fler strukturer. Demontera befintliga "
+"strukturer för att bygga fler."
 
 #: src/cgame/cg_servercmds.cpp:680
 msgid "The Overmind cannot control any more structures"
-msgstr ""
+msgstr "Överintelligensen kan inte styra fler strukturer"
 
 #: src/cgame/cg_servercmds.cpp:684
 msgid ""
@@ -5291,6 +5297,8 @@ msgstr ""
 msgid ""
 "There is no Overmind. An Overmind must be built to allow you to upgrade."
 msgstr ""
+"Det finns ingen överintelligens. En överintelligens måste byggas för att du "
+"ska kunna utvecklas."
 
 #: src/cgame/cg_servercmds.cpp:707
 msgid "You cannot evolve until your build timer has expired."
@@ -5720,11 +5728,11 @@ msgstr "Servern skapar navigeringsnät för botar … $1$%"
 
 #: src/sgame/sg_buildable.cpp:1702
 msgid "$1$ ^2built^* by $2$^*, ^3replacing^* $3$"
-msgstr ""
+msgstr "$1$ ^2byggdes^* av $2$^*, ^3ersatte^* $3$"
 
 #: src/sgame/sg_buildable.cpp:1703
 msgid "$1$ ^2built^* by $2$$3$"
-msgstr ""
+msgstr "$1$ ^2byggdes^* av $2$$3$"
 
 #: src/sgame/sg_client.cpp:845
 msgid "Name change spam protection ($1$ = $2$)"
@@ -5757,15 +5765,15 @@ msgstr "$1$^* gick med i spelet"
 
 #: src/sgame/sg_combat.cpp:627
 msgid "Your killer, $1$^*, had $2$ HP."
-msgstr ""
+msgstr "Din baneman, $1$^*, hade $2$ hälsopoäng."
 
 #: src/sgame/sg_combat.cpp:1211
 msgid "$1$ ^3DECONSTRUCTED^* by $2$"
-msgstr ""
+msgstr "$1$ ^3DEMONTERADES^* av $2$"
 
 #: src/sgame/sg_combat.cpp:1212
 msgid "$1$ ^3DESTROYED^* by $2$"
-msgstr ""
+msgstr "$1$ ^3FÖRSTÖRDES^* av $2$"
 
 #: src/sgame/sg_main.cpp:1997
 msgid "Timelimit hit"

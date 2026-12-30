@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-30 02:13+0000\n"
+"PO-Revision-Date: 2026-12-30 04:40+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -4766,22 +4766,22 @@ msgstr "av %s"
 #: src/cgame/cg_players.cpp:963
 #, c-format
 msgid "%s^* renamed to %s"
-msgstr ""
+msgstr "%s^* bytte namn till %s"
 
 #: src/cgame/cg_players.cpp:970
 #, c-format
 msgid "%s^* left the %s"
-msgstr ""
+msgstr "%s^* lämnade %s"
 
 #: src/cgame/cg_players.cpp:975
 #, c-format
 msgid "%s^* joined the %s"
-msgstr ""
+msgstr "%s^* gick med i %s"
 
 #: src/cgame/cg_players.cpp:980
 #, c-format
 msgid "%s^* left the %s and joined the %s"
-msgstr ""
+msgstr "%s^* lämnade %s och gick med i %s"
 
 #: src/cgame/cg_rocket_dataformatter.cpp:78
 #, c-format
@@ -4892,7 +4892,7 @@ msgstr "Väntar på anslutning…%i"
 #: src/cgame/cg_rocket_draw.cpp:3231
 #, c-format
 msgid "Awaiting challenge…%i"
-msgstr ""
+msgstr "Väntar på utmaning …%i"
 
 #: src/cgame/cg_rocket_draw.cpp:3235
 msgid "Awaiting gamestate…"
@@ -5338,7 +5338,7 @@ msgstr ""
 #: src/cgame/cg_servercmds.cpp:912
 #, c-format
 msgid "%sPrivate message from: ^7%s"
-msgstr ""
+msgstr "%sPrivat meddelande från: ^7%s"
 
 #: src/cgame/cg_servercmds.cpp:920
 #, c-format
@@ -5356,11 +5356,11 @@ msgstr ""
 
 #: src/cgame/cg_tutorial.cpp:46
 msgid "Jump"
-msgstr ""
+msgstr "Hoppa"
 
 #: src/cgame/cg_tutorial.cpp:47
 msgid "Crouch"
-msgstr ""
+msgstr "Huka dig"
 
 #: src/cgame/cg_tutorial.cpp:48
 msgid "Primary Attack"
@@ -5396,7 +5396,7 @@ msgstr ""
 
 #: src/cgame/cg_tutorial.cpp:56
 msgid "Global chat"
-msgstr ""
+msgstr "Global chatt"
 
 #: src/cgame/cg_tutorial.cpp:57
 msgid "Team chat"
@@ -5408,7 +5408,7 @@ msgstr ""
 
 #: src/cgame/cg_tutorial.cpp:59
 msgid "Toggle Console"
-msgstr ""
+msgstr "Visa eller dölj konsolen"
 
 #: src/cgame/cg_tutorial.cpp:60
 msgid "Toggle Menu"
@@ -5420,26 +5420,26 @@ msgstr ""
 
 #: src/cgame/cg_tutorial.cpp:106
 msgid "SHIFT-ESCAPE"
-msgstr ""
+msgstr "SKIFT-ESCAPE"
 
 #: src/cgame/cg_tutorial.cpp:113
 msgid "ESCAPE"
-msgstr ""
+msgstr "ESCAPE"
 
 #: src/cgame/cg_tutorial.cpp:124 src/cgame/rocket/rocket_keys.cpp:377
 #, c-format
 msgid "%s or %s"
-msgstr ""
+msgstr "%s eller %s"
 
 #: src/cgame/cg_tutorial.cpp:128 src/cgame/rocket/rocket_keys.cpp:381
 #, c-format
 msgid "%s, %s"
-msgstr ""
+msgstr "%s, %s"
 
 #: src/cgame/cg_tutorial.cpp:134
 #, c-format
 msgid "\"%s\" (unbound)"
-msgstr ""
+msgstr "”%s” (inte tilldelad)"
 
 #: src/cgame/cg_tutorial.cpp:178
 #, c-format
@@ -5652,7 +5652,7 @@ msgstr "Tryck på %s när du är redo att fortsätta."
 
 #: src/cgame/cg_tutorial.cpp:610
 msgid "Waiting for other players to be ready."
-msgstr ""
+msgstr "Väntar på att andra spelare ska bli redo."
 
 #: src/cgame/cg_tutorial.cpp:618
 #, c-format
@@ -5676,19 +5676,19 @@ msgstr "Tryck på %s för menyn."
 
 #: src/cgame/rocket/rocket_keys.cpp:364
 msgid "Unbound"
-msgstr ""
+msgstr "Inte tilldelad"
 
 #: src/sgame/sg_active.cpp:730
 msgid "$1$^* moved from $2$ to spectators due to inactivity"
-msgstr ""
+msgstr "$1$^* flyttades från $2$ till åskådarna på grund av inaktivitet"
 
 #: src/sgame/sg_active.cpp:748
 msgid "Ten seconds until inactivity spectate!"
-msgstr ""
+msgstr "Åskådarläge om tio sekunder på grund av inaktivitet!"
 
 #: src/sgame/sg_active.cpp:748
 msgid "Ten seconds until inactivity drop!"
-msgstr ""
+msgstr "Frånkoppling om tio sekunder på grund av inaktivitet!"
 
 #: src/sgame/sg_bot.cpp:76
 msgid "^3Alien bot names:"
@@ -5704,11 +5704,11 @@ msgstr "$1$^* frånkopplad"
 
 #: src/sgame/sg_bot_nav.cpp:160
 msgid "^1Bot navmesh generation failed!"
-msgstr ""
+msgstr "^1Det gick inte att skapa navigeringsnät för botar!"
 
 #: src/sgame/sg_bot_nav.cpp:173
 msgid "Server: generating bot navigation meshes... $1$%"
-msgstr ""
+msgstr "Servern skapar navigeringsnät för botar … $1$%"
 
 #: src/sgame/sg_buildable.cpp:1702
 msgid "$1$ ^2built^* by $2$^*, ^3replacing^* $3$"
@@ -5720,11 +5720,11 @@ msgstr ""
 
 #: src/sgame/sg_client.cpp:845
 msgid "Name change spam protection ($1$ = $2$)"
-msgstr ""
+msgstr "Skydd mot upprepade namnbyten ($1$ = $2$)"
 
 #: src/sgame/sg_client.cpp:854
 msgid "Maximum name changes reached ($1$ = $2$)"
-msgstr ""
+msgstr "Gränsen för namnbyten har nåtts ($1$ = $2$)"
 
 #: src/sgame/sg_client.cpp:862
 msgid "You cannot change your name while you are muted"
@@ -5733,10 +5733,11 @@ msgstr "Du kan inte byta namn när du är avstängd från chatten"
 #: src/sgame/sg_client.cpp:874
 msgid "Name is too long! Must be less than $1$ characters or color codes."
 msgstr ""
+"Namnet är för långt! Det måste innehålla färre än $1$ tecken eller färgkoder."
 
 #: src/sgame/sg_client.cpp:1155
 msgid "Your GUID is not secure"
-msgstr ""
+msgstr "Ditt GUID är inte säkert"
 
 #: src/sgame/sg_client.cpp:1194
 msgid "$1$^* connected"
@@ -5744,7 +5745,7 @@ msgstr "$1$^* ansluten"
 
 #: src/sgame/sg_client.cpp:1346
 msgid "$1$^* entered the game"
-msgstr ""
+msgstr "$1$^* gick med i spelet"
 
 #: src/sgame/sg_combat.cpp:627
 msgid "Your killer, $1$^*, had $2$ HP."
@@ -5760,15 +5761,15 @@ msgstr ""
 
 #: src/sgame/sg_main.cpp:1997
 msgid "Timelimit hit"
-msgstr ""
+msgstr "Tidsgränsen har nåtts"
 
 #: src/sgame/sg_main.cpp:2008
 msgid "$1$ minutes remaining!"
-msgstr ""
+msgstr "$1$ minuter återstår!"
 
 #: src/sgame/sg_main.cpp:2016
 msgid "1 minute remaining!"
-msgstr ""
+msgstr "1 minut återstår!"
 
 #: src/sgame/sg_main.cpp:2029
 msgid "Humans win"
@@ -5825,12 +5826,12 @@ msgstr "Lagen är ojämna. Aliens har fler spelare."
 #: src/sgame/sg_votes.cpp:59
 #, c-format
 msgid "Kick player '%s'"
-msgstr ""
+msgstr "Sparka ut spelaren ”%s”"
 
 #: src/sgame/sg_votes.cpp:71
 #, c-format
 msgid "Move player '%s' to spectators"
-msgstr ""
+msgstr "Flytta spelaren ”%s” till åskådarna"
 
 #: src/sgame/sg_votes.cpp:82
 msgid "$1$: player is already muted"
@@ -5839,7 +5840,7 @@ msgstr "$1$: spelaren är redan avstängd från chatten"
 #: src/sgame/sg_votes.cpp:89
 #, c-format
 msgid "Mute player '%s'"
-msgstr ""
+msgstr "Stäng av chatten för spelaren ”%s”"
 
 #: src/sgame/sg_votes.cpp:101
 msgid "$1$: player is not currently muted"
@@ -5848,7 +5849,7 @@ msgstr "$1$: spelaren är inte avstängd från chatten"
 #: src/sgame/sg_votes.cpp:108
 #, c-format
 msgid "Unmute player '%s'"
-msgstr ""
+msgstr "Återaktivera chatten för spelaren ”%s”"
 
 #: src/sgame/sg_votes.cpp:120
 msgid "$1$: player already lost building rights"
@@ -5886,7 +5887,7 @@ msgstr "$1$: talet måste vara icke-negativt och mindre än $2$"
 #: src/sgame/sg_votes.cpp:358
 #, c-format
 msgid "Fill each team with bots to %d"
-msgstr ""
+msgstr "Fyll varje lag med botar upp till %d"
 
 #: src/sgame/sg_votes.cpp:380
 #, c-format

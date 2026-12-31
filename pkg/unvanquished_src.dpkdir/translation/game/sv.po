@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-31 12:54+0000\n"
+"PO-Revision-Date: 2026-12-31 19:11+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -238,12 +238,17 @@ msgid ""
 "then they can uses those credits to buy new [lcannon] weapons, body armours "
 "or [bsuit] battlesuit, and accessories like a radar or a jetpack."
 msgstr ""
+"Människor kan tjäna krediter genom att döda utomjordingar och förstöra deras "
+"byggnader. Krediterna kan sedan användas till nya [lcannon] vapen, "
+"kroppspansar eller [bsuit] stridsdräkt och tillbehör som radar eller jetpack."
 
 #: ui/help_gameplay.rml:58
 msgid ""
 "Humans buy and sell weapons at the [armoury] armoury, make sure one is "
 "built! Use the construction kit to build an armoury if it's missing."
 msgstr ""
+"Människor köper och säljer vapen i ett [armoury] vapenförråd. Se till att "
+"det finns ett! Använd byggsatsen för att bygga ett vapenförråd om det saknas."
 
 #: ui/help_gameplay.rml:62
 msgid "Powering buildables"
@@ -364,6 +369,8 @@ msgid ""
 "Alien buildables can catch fire when they are hit with the [flamer] "
 "flamethrower or the [firebomb] firebomb."
 msgstr ""
+"Utomjordingarnas byggnader kan fatta eld när de träffas av [flamer] "
+"eldkastaren eller [firebomb] brandbomben."
 
 #: ui/help_gameplay.rml:105
 msgid ""
@@ -385,6 +392,8 @@ msgid ""
 "The [advgranger] advanced granger's spit attack can be used to put out fires "
 "or slow down intruders!"
 msgstr ""
+"Den [advgranger] avancerade grangerns spottattack kan släcka bränder eller "
+"sakta ner inkräktare!"
 
 #: ui/help_gameplay.rml:115
 msgid "Under attack"
@@ -427,6 +436,9 @@ msgid ""
 "can, try to unlock it the soonest possible. The booster will also gives you "
 "some poison to make your attacks more deadly."
 msgstr ""
+"Förstärkaren läker närliggande utomjordingar snabbt. Bygg en så snart du kan "
+"och försök låsa upp den tidigt. Förstärkaren förser också dina attacker med "
+"gift som gör dem farligare."
 
 #: ui/help_gameplay.rml:136
 msgid ""
@@ -482,6 +494,8 @@ msgid ""
 "Alien defensive structures like trapper and spiker work better on walls, "
 "building them on ceiling will protect them from grenades."
 msgstr ""
+"Utomjordingarnas försvarsbyggnader, som trapper och spiker, fungerar bättre "
+"på väggar. I taket skyddas de mot granater."
 
 #: ui/help_gameplay.rml:159
 msgid "The advanced granger can be unlocked with momentum."
@@ -516,24 +530,33 @@ msgid ""
 "Humans no longer have the Tesla defense tower nor the defense computer but "
 "they can build rocket pods."
 msgstr ""
+"Människorna har inte längre något Tesla-försvarstorn eller någon "
+"försvarsdator, men kan bygga raketpodar."
 
 #: ui/help_gameplay.rml:178
 msgid ""
 "Aliens got the spiker buildable that can deeply hurt imprudent humans, but "
 "that's a very vulnerable structure, don't put it in plain sight!"
 msgstr ""
+"Utomjordingarna har spiker, en byggnad som kan skada oförsiktiga människor "
+"svårt. Den är dock mycket sårbar, så placera den inte helt öppet!"
 
 #: ui/help_gameplay.rml:181
 msgid ""
 "The basilisk was replaced by the mantis, it cannot grab anymore but its bite "
 "slows down their victims, and it can lunge for very fast approachs."
 msgstr ""
+"Basilisken har ersatts av mantisen. Den kan inte längre gripa tag i någon, "
+"men bettet saktar ner offret och den kan kasta sig fram snabbt."
 
 #: ui/help_gameplay.rml:184
 msgid ""
 "Aliens can devolve near the overmind, and the advanced granger spit can do "
 "interesting things, try it on fire or humans!"
 msgstr ""
+"Utomjordingar kan återgå till en tidigare form nära övermind, och den "
+"avancerade grangerns spott kan användas till mycket. Prova på eld eller "
+"människor!"
 
 #: ui/hud_basics.rml:196
 msgid "Game"
@@ -590,17 +613,19 @@ msgstr "Välj din startutrustning:"
 #: ui/human_spawn.rml:45 ui/server_setup.rml:285
 #: configs/weapon/rifle.attr.cfg:1
 msgid "SMG"
-msgstr ""
+msgstr "SMG"
 
 #: ui/human_spawn.rml:46 configs/weapon/ckit.attr.cfg:1
 msgid "Construction Kit"
-msgstr ""
+msgstr "Byggsats"
 
 #: ui/human_spawn.rml:48
 msgid ""
 "The SMG is a rapid-fire starting weapon, and the construction kit builds and "
 "repairs human structures. All equipment can be traded at the armoury."
 msgstr ""
+"Kpisten är ett snabbskjutande startvapen och byggsatsen bygger och reparerar "
+"människornas byggnader. All utrustning kan köpas och säljas i vapenförrådet."
 
 #: ui/ingame_beaconmenu.rml:78
 msgid "Beacons"
@@ -1634,23 +1659,23 @@ msgstr "Förmågor"
 
 #: ui/options_keys.rml:76
 msgid "Primary attack:"
-msgstr ""
+msgstr "Primär attack:"
 
 #: ui/options_keys.rml:80
 msgid "Secondary attack:"
-msgstr ""
+msgstr "Sekundär attack:"
 
 #: ui/options_keys.rml:84
 msgid "Shoot barb:"
-msgstr ""
+msgstr "Skjut en tagg:"
 
 #: ui/options_keys.rml:88
 msgid "Throw grenade:"
-msgstr ""
+msgstr "Kasta en granat:"
 
 #: ui/options_keys.rml:92
 msgid "Reload:"
-msgstr ""
+msgstr "Ladda om:"
 
 #: ui/options_keys.rml:96
 msgid "Use medkit:"
@@ -2129,52 +2154,52 @@ msgstr "VARNING: Förhandsvisningen fungerar bara i spelet."
 
 #: ui/options_ui.rml:97
 msgid "Weapon"
-msgstr ""
+msgstr "Vapen"
 
 #: ui/options_ui.rml:100 configs/weapon/blaster.attr.cfg:1
 msgid "Blaster"
-msgstr ""
+msgstr "Blaster"
 
 #: ui/options_ui.rml:101
 msgid "Rifle"
-msgstr ""
+msgstr "Gevär"
 
 #: ui/options_ui.rml:102
 msgid "Pain Saw"
-msgstr ""
+msgstr "Painsaw"
 
 #: ui/options_ui.rml:103 ui/server_setup.rml:293
 #: configs/weapon/shotgun.attr.cfg:1
 msgid "Shotgun"
-msgstr ""
+msgstr "Hagelgevär"
 
 #: ui/options_ui.rml:104 ui/server_setup.rml:297 configs/weapon/lgun.attr.cfg:1
 msgid "Lasgun"
-msgstr ""
+msgstr "Lasergevär"
 
 #: ui/options_ui.rml:105 ui/server_setup.rml:301
 #: configs/weapon/mdriver.attr.cfg:1
 msgid "Mass Driver"
-msgstr ""
+msgstr "Mass Driver"
 
 #: ui/options_ui.rml:106 ui/server_setup.rml:305
 #: configs/weapon/chaingun.attr.cfg:1
 msgid "Chaingun"
-msgstr ""
+msgstr "Kulspruta"
 
 #: ui/options_ui.rml:107
 msgid "Flamer"
-msgstr ""
+msgstr "Eldkastare"
 
 #: ui/options_ui.rml:108 ui/server_setup.rml:313
 #: configs/weapon/prifle.attr.cfg:1
 msgid "Pulse Rifle"
-msgstr ""
+msgstr "Pulsgevär"
 
 #: ui/options_ui.rml:109 ui/server_setup.rml:317
 #: configs/weapon/lcannon.attr.cfg:1
 msgid "Lucifer Cannon"
-msgstr ""
+msgstr "Luciferraketkanon"
 
 #: ui/options_ui.rml:120
 msgid "Crosshair visiblity"
@@ -2654,19 +2679,19 @@ msgstr "Var för sig"
 
 #: ui/server_setup.rml:278
 msgid "Primary Weapons"
-msgstr ""
+msgstr "Primärvapen"
 
 #: ui/server_setup.rml:281
 msgid "Construction Kit (repairs)"
-msgstr ""
+msgstr "Byggsats (reparationer)"
 
 #: ui/server_setup.rml:289 configs/weapon/psaw.attr.cfg:1
 msgid "Painsaw"
-msgstr ""
+msgstr "Painsaw"
 
 #: ui/server_setup.rml:309 configs/weapon/flamer.attr.cfg:1
 msgid "Flamethrower"
-msgstr ""
+msgstr "Eldkastare"
 
 #: ui/server_setup.rml:319
 msgid "Armors"
@@ -2674,39 +2699,39 @@ msgstr "Rustningar"
 
 #: ui/server_setup.rml:322
 msgid "whether bots buy Light Armour"
-msgstr ""
+msgstr "Om bottar köper lätt pansar"
 
 #: ui/server_setup.rml:326
 msgid "whether bots buy Medium Armour"
-msgstr ""
+msgstr "Om bottar köper medeltungt pansar"
 
 #: ui/server_setup.rml:330
 msgid "whether bots buy the Battlesuit"
-msgstr ""
+msgstr "Om bottar köper stridsdräkten"
 
 #: ui/server_setup.rml:335 configs/upgrades/firebomb.attr.cfg:2
 msgid "Firebomb"
-msgstr ""
+msgstr "Brandbomb"
 
 #: ui/server_setup.rml:339 configs/upgrades/gren.attr.cfg:2
 msgid "Grenade"
-msgstr ""
+msgstr "Granat"
 
 #: ui/server_setup.rml:343 configs/upgrades/radar.attr.cfg:2
 msgid "Radar"
-msgstr ""
+msgstr "Radar"
 
 #: ui/server_setup.rml:352
 msgid "Alien bots morph"
-msgstr ""
+msgstr "Utomjordingarnas bottar utvecklas"
 
 #: ui/server_setup.rml:374
 msgid "Advanced Marauder"
-msgstr ""
+msgstr "Avancerad marauder"
 
 #: ui/server_setup.rml:382
 msgid "Advanced Dragoon"
-msgstr ""
+msgstr "Avancerad dragoon"
 
 #: ui/shared/language_list.rml:4
 msgid "Some languages are not fully translated."
@@ -2748,7 +2773,7 @@ msgstr ""
 
 #: configs/buildables/acid_tube.attr.cfg:2
 msgid "Acid Tube"
-msgstr ""
+msgstr "Syrarör"
 
 #: configs/buildables/acid_tube.attr.cfg:3
 msgid ""
@@ -2756,10 +2781,13 @@ msgid ""
 "Sprays corrosive gas on approaching humans.\n"
 "Most effective in groups or in conjunction with a trapper."
 msgstr ""
+"Försvar av utomjordingarnas bas.\n"
+"Sprejar frätande gas på människor som närmar sig.\n"
+"Effektivast i grupp eller tillsammans med en trapper."
 
 #: configs/buildables/arm.attr.cfg:2
 msgid "Armoury"
-msgstr ""
+msgstr "Vapenförråd"
 
 #: configs/buildables/arm.attr.cfg:3
 msgid ""
@@ -2767,6 +2795,9 @@ msgid ""
 "Provides equipment for sale to the human team.\n"
 "Required in order to access more advanced weapons and items."
 msgstr ""
+"Människornas uppgraderingsbyggnad.\n"
+"Säljer utrustning till människolaget.\n"
+"Krävs för att få tillgång till mer avancerade vapen och föremål."
 
 #: configs/buildables/barricade.attr.cfg:2
 msgid "Barricade"
@@ -2792,6 +2823,9 @@ msgid ""
 "Provides a healing aura to regenerate aliens surrounding it.\n"
 "Contact with the booster provides temporary poison to alien attacks."
 msgstr ""
+"Utomjordingarnas stödkonstruktion.\n"
+"Ger en läkande aura som återställer hälsan hos närliggande utomjordingar.\n"
+"Kontakt med förstärkaren ger utomjordingarnas attacker tillfälligt gift."
 
 #: configs/buildables/drill.attr.cfg:2
 msgid "Drill"
@@ -2823,7 +2857,7 @@ msgstr ""
 
 #: configs/buildables/hive.attr.cfg:2
 msgid "Hive"
-msgstr ""
+msgstr "Svärmbo"
 
 #: configs/buildables/hive.attr.cfg:3
 msgid ""
@@ -2831,6 +2865,9 @@ msgid ""
 "Launches a swarm of angry, buzzing aliens.\n"
 "The swarm will chase and severely damage approaching humans."
 msgstr ""
+"Utomjordingarnas försvarsbyggnad.\n"
+"Släpper ut en svärm av arga, surrande utomjordingar.\n"
+"Svärmen förföljer människor som närmar sig och skadar dem svårt."
 
 #: configs/buildables/leech.attr.cfg:2
 msgid "Leech"
@@ -2862,13 +2899,15 @@ msgstr ""
 
 #: configs/buildables/mgturret.attr.cfg:2 configs/weapon/mgturret.attr.cfg:1
 msgid "Machinegun Turret"
-msgstr ""
+msgstr "Kulsprutetorn"
 
 #: configs/buildables/mgturret.attr.cfg:3
 msgid ""
 "Automated defense structure.\n"
 "Deals reliable damage at close range with an automated machine gun."
 msgstr ""
+"Automatiserad försvarsbyggnad.\n"
+"Gör tillförlitlig skada på nära håll med en automatisk kulspruta."
 
 #: configs/buildables/overmind.attr.cfg:2
 msgid "Overmind"
@@ -2900,7 +2939,7 @@ msgstr ""
 
 #: configs/buildables/rocketpod.attr.cfg:2 configs/weapon/rocketpod.attr.cfg:1
 msgid "Rocket Pod"
-msgstr ""
+msgstr "Raketpod"
 
 #: configs/buildables/rocketpod.attr.cfg:3
 msgid ""
@@ -2908,10 +2947,13 @@ msgid ""
 "Shoots tracking missiles that deal high damage at a large range.\n"
 "Won't shoot if it could damage itself or humans and their equipment."
 msgstr ""
+"Automatiserad försvarsbyggnad.\n"
+"Avfyrar målsökande robotar som gör stor skada på långt håll.\n"
+"Skjuter inte om den kan skada sig själv, människor eller deras utrustning."
 
 #: configs/buildables/spiker.attr.cfg:2
 msgid "Spiker"
-msgstr ""
+msgstr "Spiker"
 
 #: configs/buildables/spiker.attr.cfg:3
 msgid ""
@@ -2920,6 +2962,9 @@ msgid ""
 "Will weigh the risk of hurting friendly units against the odds of hurting "
 "enemies."
 msgstr ""
+"Försvar av utomjordingarnas bas.\n"
+"Skjuter en skur av taggar mot fiender som närmar sig.\n"
+"Väger risken att skada allierade mot möjligheten att skada fiender."
 
 #: configs/buildables/telenode.attr.cfg:2
 msgid "Telenode"
@@ -2937,7 +2982,7 @@ msgstr ""
 
 #: configs/buildables/trapper.attr.cfg:2
 msgid "Trapper"
-msgstr ""
+msgstr "Trapper"
 
 #: configs/buildables/trapper.attr.cfg:3
 msgid ""
@@ -2945,6 +2990,9 @@ msgid ""
 "Does not deal damage, but traps humans with a sticky blob.\n"
 "Must be built on walls or ceilings for full effect."
 msgstr ""
+"Utomjordingarnas försvarsbyggnad.\n"
+"Gör ingen skada men fångar människor i en klibbig klump.\n"
+"Måste byggas på väggar eller i taket för full effekt."
 
 #: configs/classes/builder.attr.cfg:1
 msgid ""
@@ -3058,6 +3106,9 @@ msgid ""
 "Spreads flames over a wide area.\n"
 "Harmful to teammates."
 msgstr ""
+"Brandgranat.\n"
+"Sprider eld över ett stort område.\n"
+"Skadar även lagkamrater."
 
 #: configs/upgrades/gren.attr.cfg:3
 msgid ""
@@ -3065,6 +3116,9 @@ msgid ""
 "Deals heavy splash damage in a wide radius.\n"
 "Harmful to teammates."
 msgstr ""
+"Splittergranat.\n"
+"Gör stor områdesskada inom en vid radie.\n"
+"Skadar även lagkamrater."
 
 #: configs/upgrades/jetpack.attr.cfg:2
 msgid "Jet Pack"
@@ -3117,10 +3171,12 @@ msgid ""
 "Scanning tool.\n"
 "Indicates presence of nearby friends and foes."
 msgstr ""
+"Skanningsverktyg.\n"
+"Visar om det finns vänner och fiender i närheten."
 
 #: configs/weapon/abuild.attr.cfg:1 configs/weapon/abuildupg.attr.cfg:1
 msgid "Alien build weapon"
-msgstr ""
+msgstr "Utomjordingarnas byggvapen"
 
 #: configs/weapon/chaingun.attr.cfg:2
 msgid ""
@@ -3129,6 +3185,10 @@ msgid ""
 "High spread, rapidly loses effectiveness at range.\n"
 "Less recoil when equiped with a battlesuit."
 msgstr ""
+"Snabbskjutande attackvapen.\n"
+"Ett stort ammunitionsband medger långvarig beskjutning.\n"
+"Stor spridning gör vapnet snabbt mindre effektivt på långt håll.\n"
+"Mindre rekyl med en stridsdräkt."
 
 #: configs/weapon/ckit.attr.cfg:2
 msgid ""
@@ -3136,6 +3196,9 @@ msgid ""
 "Deals no damage, but can repair structures.\n"
 "Requires a brief delay between buildings."
 msgstr ""
+"Verktyg för att bygga baser.\n"
+"Gör ingen skada men kan reparera byggnader.\n"
+"Kräver en kort paus mellan byggena."
 
 #: configs/weapon/flamer.attr.cfg:2
 msgid ""
@@ -3143,6 +3206,10 @@ msgid ""
 "Flames adhere to surfaces and structures, dealing damage.\n"
 "Incinerates smaller aliens, highly effective in vents."
 msgstr ""
+"Undertryckande närstridsvapen.\n"
+"Eldslågorna fastnar på ytor och byggnader och skadar dem.\n"
+"Bränner mindre utomjordingar till aska och är mycket effektivt i "
+"ventilationsschakt."
 
 #: configs/weapon/lcannon.attr.cfg:2
 msgid ""
@@ -3150,30 +3217,34 @@ msgid ""
 "Primary charges up a massive shot, secondary a quick blast.\n"
 "Annihilates larger aliens and their base structures."
 msgstr ""
+"Tungt energivapen.\n"
+"Primär attack laddar ett kraftigt skott, sekundär attack ger en snabb "
+"salva.\n"
+"Förintar större utomjordingar och deras basbyggnader."
 
 #: configs/weapon/level0.attr.cfg:1 configs/weapon/level2.attr.cfg:1
 msgid "Bite"
-msgstr ""
+msgstr "Bett"
 
 #: configs/weapon/level1.attr.cfg:1
 msgid "Claws"
-msgstr ""
+msgstr "Klor"
 
 #: configs/weapon/level2upg.attr.cfg:1
 msgid "Zap"
-msgstr ""
+msgstr "Elstöt"
 
 #: configs/weapon/level3.attr.cfg:1
 msgid "Pounce"
-msgstr ""
+msgstr "Språng"
 
 #: configs/weapon/level3upg.attr.cfg:1
 msgid "Pounce (upgrade)"
-msgstr ""
+msgstr "Språng (uppgradering)"
 
 #: configs/weapon/level4.attr.cfg:1
 msgid "Charge"
-msgstr ""
+msgstr "Ladda"
 
 #: configs/weapon/lgun.attr.cfg:2
 msgid ""
@@ -3181,6 +3252,9 @@ msgid ""
 "Fires rapid shots with moderate damage and no recoil.\n"
 "Can be recharged at human power structures."
 msgstr ""
+"Energivapen med lång räckvidd.\n"
+"Avfyrar snabba skott med måttlig skada och utan rekyl.\n"
+"Kan laddas om vid människornas energibyggnader."
 
 #: configs/weapon/mdriver.attr.cfg:2
 msgid ""
@@ -3188,6 +3262,9 @@ msgid ""
 "Secondary activates a targeting scope.\n"
 "Deals heavy damage at long distances."
 msgstr ""
+"Prickskyttegevär med magasin.\n"
+"Sekundär attack aktiverar kikarsiktet.\n"
+"Gör stor skada på långt håll."
 
 #: configs/weapon/prifle.attr.cfg:2
 msgid ""
@@ -3195,6 +3272,9 @@ msgid ""
 "Rapidly shreds through aliens of all sizes.\n"
 "Can be recharged at human power structures."
 msgstr ""
+"Energivapen med magasin.\n"
+"Sliter snabbt sönder utomjordingar i alla storlekar.\n"
+"Kan laddas om vid människornas energibyggnader."
 
 #: configs/weapon/psaw.attr.cfg:2
 msgid ""
@@ -3202,6 +3282,9 @@ msgid ""
 "Deals massive damage at close range.\n"
 "Shreds through stationary targets."
 msgstr ""
+"Människornas energisåg.\n"
+"Gör enorm skada på nära håll.\n"
+"Sliter sönder stillastående mål."
 
 #: configs/weapon/rifle.attr.cfg:2
 msgid ""
@@ -3209,6 +3292,9 @@ msgid ""
 "Generally effective against most alien forms.\n"
 "Clip-based, requires a slow reload."
 msgstr ""
+"Grundläggande infanterivapen.\n"
+"Oftast effektivt mot de flesta former av utomjordingar.\n"
+"Använder magasin och tar tid att ladda om."
 
 #: configs/weapon/shotgun.attr.cfg:2
 msgid ""
@@ -3216,6 +3302,9 @@ msgid ""
 "Deals heavy damage per shot.\n"
 "High spread, rapidly loses effectiveness at range."
 msgstr ""
+"Stridshagelgevär med magasin.\n"
+"Gör stor skada per skott.\n"
+"Stor spridning gör det snabbt mindre effektivt på långt håll."
 
 #: src/cgame/cg_event.cpp:282
 msgctxt "male"
@@ -3340,242 +3429,242 @@ msgstr "%s%s ^*träffades av syran"
 #: src/cgame/cg_event.cpp:318
 msgctxt "male"
 msgid "%s%s ^*was gunned down by a turret"
-msgstr ""
+msgstr "%s%s ^*sköts ned av ett kanontorn"
 
 #: src/cgame/cg_event.cpp:318
 msgctxt "female"
 msgid "%s%s ^*was gunned down by a turret"
-msgstr ""
+msgstr "%s%s ^*sköts ned av ett kanontorn"
 
 #: src/cgame/cg_event.cpp:318
 msgctxt "neuter"
 msgid "%s%s ^*was gunned down by a turret"
-msgstr ""
+msgstr "%s%s ^*sköts ned av ett kanontorn"
 
 #: src/cgame/cg_event.cpp:319
 msgctxt "male"
 msgid "%s%s ^*was gunned down by a turret; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sköts ned av ett kanontorn; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:319
 msgctxt "female"
 msgid "%s%s ^*was gunned down by a turret; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sköts ned av ett kanontorn; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:319
 msgctxt "neuter"
 msgid "%s%s ^*was gunned down by a turret; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sköts ned av ett kanontorn; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:323
 msgctxt "male"
 msgid "%s%s ^*caught a rocket"
-msgstr ""
+msgstr "%s%s ^*träffades av en raket"
 
 #: src/cgame/cg_event.cpp:323
 msgctxt "female"
 msgid "%s%s ^*caught a rocket"
-msgstr ""
+msgstr "%s%s ^*träffades av en raket"
 
 #: src/cgame/cg_event.cpp:323
 msgctxt "neuter"
 msgid "%s%s ^*caught a rocket"
-msgstr ""
+msgstr "%s%s ^*träffades av en raket"
 
 #: src/cgame/cg_event.cpp:324
 msgctxt "male"
 msgid "%s%s ^*caught a rocket; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*träffades av en raket; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:324
 msgctxt "female"
 msgid "%s%s ^*caught a rocket; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*träffades av en raket; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:324
 msgctxt "neuter"
 msgid "%s%s ^*caught a rocket; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*träffades av en raket; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:328
 msgctxt "male"
 msgid "%s%s ^*was melted by an acid tube"
-msgstr ""
+msgstr "%s%s ^*smältes av ett syrarör"
 
 #: src/cgame/cg_event.cpp:328
 msgctxt "female"
 msgid "%s%s ^*was melted by an acid tube"
-msgstr ""
+msgstr "%s%s ^*smältes av ett syrarör"
 
 #: src/cgame/cg_event.cpp:328
 msgctxt "neuter"
 msgid "%s%s ^*was melted by an acid tube"
-msgstr ""
+msgstr "%s%s ^*smältes av ett syrarör"
 
 #: src/cgame/cg_event.cpp:329
 msgctxt "male"
 msgid "%s%s ^*was melted by an acid tube; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*smältes av ett syrarör; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:329
 msgctxt "female"
 msgid "%s%s ^*was melted by an acid tube; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*smältes av ett syrarör; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:329
 msgctxt "neuter"
 msgid "%s%s ^*was melted by an acid tube; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*smältes av ett syrarör; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:333
 msgctxt "male"
 msgid "%s%s ^*was flechetted by a spiker"
-msgstr ""
+msgstr "%s%s ^*genomborrades av en spiker"
 
 #: src/cgame/cg_event.cpp:333
 msgctxt "female"
 msgid "%s%s ^*was flechetted by a spiker"
-msgstr ""
+msgstr "%s%s ^*genomborrades av en spiker"
 
 #: src/cgame/cg_event.cpp:333
 msgctxt "neuter"
 msgid "%s%s ^*was flechetted by a spiker"
-msgstr ""
+msgstr "%s%s ^*genomborrades av en spiker"
 
 #: src/cgame/cg_event.cpp:334
 msgctxt "male"
 msgid "%s%s ^*was flechetted by a spiker; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*genomborrades av en spiker; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:334
 msgctxt "female"
 msgid "%s%s ^*was flechetted by a spiker; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*genomborrades av en spiker; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:334
 msgctxt "neuter"
 msgid "%s%s ^*was flechetted by a spiker; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*genomborrades av en spiker; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:338
 msgctxt "male"
 msgid "%s%s ^*was whipped by the overmind"
-msgstr ""
+msgstr "%s%s ^*piskades av övermind"
 
 #: src/cgame/cg_event.cpp:338
 msgctxt "female"
 msgid "%s%s ^*was whipped by the overmind"
-msgstr ""
+msgstr "%s%s ^*piskades av övermind"
 
 #: src/cgame/cg_event.cpp:338
 msgctxt "neuter"
 msgid "%s%s ^*was whipped by the overmind"
-msgstr ""
+msgstr "%s%s ^*piskades av övermind"
 
 #: src/cgame/cg_event.cpp:339
 msgctxt "male"
 msgid "%s%s ^*was whipped by the overmind; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*piskades av övermind; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:339
 msgctxt "female"
 msgid "%s%s ^*was whipped by the overmind; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*piskades av övermind; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:339
 msgctxt "neuter"
 msgid "%s%s ^*was whipped by the overmind; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*piskades av övermind; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:343
 msgctxt "male"
 msgid "%s%s ^*was fried by the reactor"
-msgstr ""
+msgstr "%s%s ^*grillades av reaktorn"
 
 #: src/cgame/cg_event.cpp:343
 msgctxt "female"
 msgid "%s%s ^*was fried by the reactor"
-msgstr ""
+msgstr "%s%s ^*grillades av reaktorn"
 
 #: src/cgame/cg_event.cpp:343
 msgctxt "neuter"
 msgid "%s%s ^*was fried by the reactor"
-msgstr ""
+msgstr "%s%s ^*grillades av reaktorn"
 
 #: src/cgame/cg_event.cpp:344
 msgctxt "male"
 msgid "%s%s ^*was fried by the reactor; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*grillades av reaktorn; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:344
 msgctxt "female"
 msgid "%s%s ^*was fried by the reactor; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*grillades av reaktorn; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:344
 msgctxt "neuter"
 msgid "%s%s ^*was fried by the reactor; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*grillades av reaktorn; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:348
 msgctxt "male"
 msgid "%s%s ^*couldn't avoid the granger"
-msgstr ""
+msgstr "%s%s ^*kunde inte undvika grangern"
 
 #: src/cgame/cg_event.cpp:348
 msgctxt "female"
 msgid "%s%s ^*couldn't avoid the granger"
-msgstr ""
+msgstr "%s%s ^*kunde inte undvika grangern"
 
 #: src/cgame/cg_event.cpp:348
 msgctxt "neuter"
 msgid "%s%s ^*couldn't avoid the granger"
-msgstr ""
+msgstr "%s%s ^*kunde inte undvika grangern"
 
 #: src/cgame/cg_event.cpp:349
 msgctxt "male"
 msgid "%s%s ^*couldn't avoid the granger; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*kunde inte undvika grangern; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:349
 msgctxt "female"
 msgid "%s%s ^*couldn't avoid the granger; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*kunde inte undvika grangern; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:349
 msgctxt "neuter"
 msgid "%s%s ^*couldn't avoid the granger; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*kunde inte undvika grangern; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:353
 msgctxt "male"
 msgid "%s%s ^*was consumed by the swarm"
-msgstr ""
+msgstr "%s%s ^*slukades av svärmen"
 
 #: src/cgame/cg_event.cpp:353
 msgctxt "female"
 msgid "%s%s ^*was consumed by the swarm"
-msgstr ""
+msgstr "%s%s ^*slukades av svärmen"
 
 #: src/cgame/cg_event.cpp:353
 msgctxt "neuter"
 msgid "%s%s ^*was consumed by the swarm"
-msgstr ""
+msgstr "%s%s ^*slukades av svärmen"
 
 #: src/cgame/cg_event.cpp:354
 msgctxt "male"
 msgid "%s%s ^*was consumed by the swarm; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slukades av svärmen; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:354
 msgctxt "female"
 msgid "%s%s ^*was consumed by the swarm; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slukades av svärmen; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:354
 msgctxt "neuter"
 msgid "%s%s ^*was consumed by the swarm; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slukades av svärmen; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:360
 msgctxt "male"
@@ -3610,317 +3699,317 @@ msgstr "%s%s ^*såg ljuset, med hjälp av %s%s%s^*"
 #: src/cgame/cg_event.cpp:390
 msgctxt "male"
 msgid "%s%s ^*was sawn by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*sågades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:390
 msgctxt "female"
 msgid "%s%s ^*was sawn by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*sågades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:390
 msgctxt "neuter"
 msgid "%s%s ^*was sawn by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*sågades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:391
 msgctxt "male"
 msgid "%s%s ^*was sawn by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sågades av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:391
 msgctxt "female"
 msgid "%s%s ^*was sawn by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sågades av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:391
 msgctxt "neuter"
 msgid "%s%s ^*was sawn by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sågades av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:395
 msgctxt "male"
 msgid "%s%s ^*was blasted by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*blåstes bort av %s%s%s"
 
 #: src/cgame/cg_event.cpp:395
 msgctxt "female"
 msgid "%s%s ^*was blasted by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*blåstes bort av %s%s%s"
 
 #: src/cgame/cg_event.cpp:395
 msgctxt "neuter"
 msgid "%s%s ^*was blasted by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*blåstes bort av %s%s%s"
 
 #: src/cgame/cg_event.cpp:396
 msgctxt "male"
 msgid "%s%s ^*was blasted by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*blåstes bort av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:396
 msgctxt "female"
 msgid "%s%s ^*was blasted by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*blåstes bort av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:396
 msgctxt "neuter"
 msgid "%s%s ^*was blasted by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*blåstes bort av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:400
 msgctxt "male"
 msgid "%s%s ^*was machinegunned by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*besköts av %s%s%s"
 
 #: src/cgame/cg_event.cpp:400
 msgctxt "female"
 msgid "%s%s ^*was machinegunned by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*besköts av %s%s%s"
 
 #: src/cgame/cg_event.cpp:400
 msgctxt "neuter"
 msgid "%s%s ^*was machinegunned by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*besköts av %s%s%s"
 
 #: src/cgame/cg_event.cpp:401
 msgctxt "male"
 msgid "%s%s ^*was machinegunned by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*besköts av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:401
 msgctxt "female"
 msgid "%s%s ^*was machinegunned by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*besköts av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:401
 msgctxt "neuter"
 msgid "%s%s ^*was machinegunned by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*besköts av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:405
 msgctxt "male"
 msgid "%s%s ^*was mowed down by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*mejades ned av %s%s%s"
 
 #: src/cgame/cg_event.cpp:405
 msgctxt "female"
 msgid "%s%s ^*was mowed down by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*mejades ned av %s%s%s"
 
 #: src/cgame/cg_event.cpp:405
 msgctxt "neuter"
 msgid "%s%s ^*was mowed down by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*mejades ned av %s%s%s"
 
 #: src/cgame/cg_event.cpp:406
 msgctxt "male"
 msgid "%s%s ^*was mowed down by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*mejades ned av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:406
 msgctxt "female"
 msgid "%s%s ^*was mowed down by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*mejades ned av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:406
 msgctxt "neuter"
 msgid "%s%s ^*was mowed down by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*mejades ned av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:410
 msgctxt "male"
 msgid "%s%s ^*was gunned down by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*sköts ned av %s%s%s"
 
 #: src/cgame/cg_event.cpp:410
 msgctxt "female"
 msgid "%s%s ^*was gunned down by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*sköts ned av %s%s%s"
 
 #: src/cgame/cg_event.cpp:410
 msgctxt "neuter"
 msgid "%s%s ^*was gunned down by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*sköts ned av %s%s%s"
 
 #: src/cgame/cg_event.cpp:411
 msgctxt "male"
 msgid "%s%s ^*was gunned down by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sköts ned av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:411
 msgctxt "female"
 msgid "%s%s ^*was gunned down by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sköts ned av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:411
 msgctxt "neuter"
 msgid "%s%s ^*was gunned down by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sköts ned av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:415
 msgctxt "male"
 msgid "%s%s ^*was seared by %s%s%s^*'s pulse blast"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s pulse blast"
 
 #: src/cgame/cg_event.cpp:415
 msgctxt "female"
 msgid "%s%s ^*was seared by %s%s%s^*'s pulse blast"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s pulse blast"
 
 #: src/cgame/cg_event.cpp:415
 msgctxt "neuter"
 msgid "%s%s ^*was seared by %s%s%s^*'s pulse blast"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s pulse blast"
 
 #: src/cgame/cg_event.cpp:416
 msgctxt "male"
 msgid "%s%s ^*was seared by %s%s%s^*'s pulse blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s pulse blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:416
 msgctxt "female"
 msgid "%s%s ^*was seared by %s%s%s^*'s pulse blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s pulse blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:416
 msgctxt "neuter"
 msgid "%s%s ^*was seared by %s%s%s^*'s pulse blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s pulse blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:420
 msgctxt "male"
 msgid "%s%s ^*was sniped by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*pricksköts av %s%s%s"
 
 #: src/cgame/cg_event.cpp:420
 msgctxt "female"
 msgid "%s%s ^*was sniped by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*pricksköts av %s%s%s"
 
 #: src/cgame/cg_event.cpp:420
 msgctxt "neuter"
 msgid "%s%s ^*was sniped by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*pricksköts av %s%s%s"
 
 #: src/cgame/cg_event.cpp:421
 msgctxt "male"
 msgid "%s%s ^*was sniped by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*pricksköts av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:421
 msgctxt "female"
 msgid "%s%s ^*was sniped by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*pricksköts av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:421
 msgctxt "neuter"
 msgid "%s%s ^*was sniped by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*pricksköts av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:425
 msgctxt "male"
 msgid "%s%s ^*was lasered by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*lasrades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:425
 msgctxt "female"
 msgid "%s%s ^*was lasered by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*lasrades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:425
 msgctxt "neuter"
 msgid "%s%s ^*was lasered by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*lasrades av %s%s%s"
 
 #: src/cgame/cg_event.cpp:426
 msgctxt "male"
 msgid "%s%s ^*was lasered by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*lasrades av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:426
 msgctxt "female"
 msgid "%s%s ^*was lasered by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*lasrades av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:426
 msgctxt "neuter"
 msgid "%s%s ^*was lasered by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*lasrades av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:431
 msgctxt "male"
 msgid "%s%s ^*was grilled by %s%s%s^*'s flame"
-msgstr ""
+msgstr "%s%s ^*grillades av %s%s%s^*s flame"
 
 #: src/cgame/cg_event.cpp:431
 msgctxt "female"
 msgid "%s%s ^*was grilled by %s%s%s^*'s flame"
-msgstr ""
+msgstr "%s%s ^*grillades av %s%s%s^*s flame"
 
 #: src/cgame/cg_event.cpp:431
 msgctxt "neuter"
 msgid "%s%s ^*was grilled by %s%s%s^*'s flame"
-msgstr ""
+msgstr "%s%s ^*grillades av %s%s%s^*s flame"
 
 #: src/cgame/cg_event.cpp:432
 msgctxt "male"
 msgid "%s%s ^*was grilled by %s%s%s^*'s flame; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*grillades av %s%s%s^*s flame; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:432
 msgctxt "female"
 msgid "%s%s ^*was grilled by %s%s%s^*'s flame; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*grillades av %s%s%s^*s flame; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:432
 msgctxt "neuter"
 msgid "%s%s ^*was grilled by %s%s%s^*'s flame; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*grillades av %s%s%s^*s flame; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:433
 msgctxt "male"
 msgid "%s%s ^*was charred to a crisp"
-msgstr ""
+msgstr "%s%s ^*förkolnades"
 
 #: src/cgame/cg_event.cpp:433
 msgctxt "female"
 msgid "%s%s ^*was charred to a crisp"
-msgstr ""
+msgstr "%s%s ^*förkolnades"
 
 #: src/cgame/cg_event.cpp:433
 msgctxt "neuter"
 msgid "%s%s ^*was charred to a crisp"
-msgstr ""
+msgstr "%s%s ^*förkolnades"
 
 #: src/cgame/cg_event.cpp:437
 msgctxt "male"
 msgid "%s%s ^*was burned by %s%s%s^*'s fire"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s fire"
 
 #: src/cgame/cg_event.cpp:437
 msgctxt "female"
 msgid "%s%s ^*was burned by %s%s%s^*'s fire"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s fire"
 
 #: src/cgame/cg_event.cpp:437
 msgctxt "neuter"
 msgid "%s%s ^*was burned by %s%s%s^*'s fire"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s fire"
 
 #: src/cgame/cg_event.cpp:438
 msgctxt "male"
 msgid "%s%s ^*was burned by %s%s%s^*'s fire; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s fire; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:438
 msgctxt "female"
 msgid "%s%s ^*was burned by %s%s%s^*'s fire; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s fire; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:438
 msgctxt "neuter"
 msgid "%s%s ^*was burned by %s%s%s^*'s fire; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes av %s%s%s^*s fire; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:439
 msgctxt "male"
@@ -3940,467 +4029,467 @@ msgstr "%s%s ^*brändes till döds"
 #: src/cgame/cg_event.cpp:443
 msgctxt "male"
 msgid "%s%s ^*was annihilated by %s%s%s^*'s plasma blast"
-msgstr ""
+msgstr "%s%s ^*förintades av %s%s%s^*s plasma blast"
 
 #: src/cgame/cg_event.cpp:443
 msgctxt "female"
 msgid "%s%s ^*was annihilated by %s%s%s^*'s plasma blast"
-msgstr ""
+msgstr "%s%s ^*förintades av %s%s%s^*s plasma blast"
 
 #: src/cgame/cg_event.cpp:443
 msgctxt "neuter"
 msgid "%s%s ^*was annihilated by %s%s%s^*'s plasma blast"
-msgstr ""
+msgstr "%s%s ^*förintades av %s%s%s^*s plasma blast"
 
 #: src/cgame/cg_event.cpp:444
 msgctxt "male"
 msgid "%s%s ^*was annihilated by %s%s%s^*'s plasma blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*förintades av %s%s%s^*s plasma blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:444
 msgctxt "female"
 msgid "%s%s ^*was annihilated by %s%s%s^*'s plasma blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*förintades av %s%s%s^*s plasma blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:444
 msgctxt "neuter"
 msgid "%s%s ^*was annihilated by %s%s%s^*'s plasma blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*förintades av %s%s%s^*s plasma blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:448
 msgctxt "male"
 msgid "%s%s ^*was irradiated by %s%s%s^*'s plasma blast"
-msgstr ""
+msgstr "%s%s ^*bestrålades av %s%s%s^*s plasma blast"
 
 #: src/cgame/cg_event.cpp:448
 msgctxt "female"
 msgid "%s%s ^*was irradiated by %s%s%s^*'s plasma blast"
-msgstr ""
+msgstr "%s%s ^*bestrålades av %s%s%s^*s plasma blast"
 
 #: src/cgame/cg_event.cpp:448
 msgctxt "neuter"
 msgid "%s%s ^*was irradiated by %s%s%s^*'s plasma blast"
-msgstr ""
+msgstr "%s%s ^*bestrålades av %s%s%s^*s plasma blast"
 
 #: src/cgame/cg_event.cpp:449
 msgctxt "male"
 msgid "%s%s ^*was irradiated by %s%s%s^*'s plasma blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*bestrålades av %s%s%s^*s plasma blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:449
 msgctxt "female"
 msgid "%s%s ^*was irradiated by %s%s%s^*'s plasma blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*bestrålades av %s%s%s^*s plasma blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:449
 msgctxt "neuter"
 msgid "%s%s ^*was irradiated by %s%s%s^*'s plasma blast; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*bestrålades av %s%s%s^*s plasma blast; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:450
 msgctxt "male"
 msgid "%s%s ^*was irradiated"
-msgstr ""
+msgstr "%s%s ^*bestrålades"
 
 #: src/cgame/cg_event.cpp:450
 msgctxt "female"
 msgid "%s%s ^*was irradiated"
-msgstr ""
+msgstr "%s%s ^*bestrålades"
 
 #: src/cgame/cg_event.cpp:450
 msgctxt "neuter"
 msgid "%s%s ^*was irradiated"
-msgstr ""
+msgstr "%s%s ^*bestrålades"
 
 #: src/cgame/cg_event.cpp:454
 msgctxt "male"
 msgid "%s%s ^*was blown up by %s%s%s^*'s grenade"
-msgstr ""
+msgstr "%s%s ^*sprängdes av %s%s%s^*s grenade"
 
 #: src/cgame/cg_event.cpp:454
 msgctxt "female"
 msgid "%s%s ^*was blown up by %s%s%s^*'s grenade"
-msgstr ""
+msgstr "%s%s ^*sprängdes av %s%s%s^*s grenade"
 
 #: src/cgame/cg_event.cpp:454
 msgctxt "neuter"
 msgid "%s%s ^*was blown up by %s%s%s^*'s grenade"
-msgstr ""
+msgstr "%s%s ^*sprängdes av %s%s%s^*s grenade"
 
 #: src/cgame/cg_event.cpp:455
 msgctxt "male"
 msgid "%s%s ^*was blown up by %s%s%s^*'s grenade; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sprängdes av %s%s%s^*s grenade; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:455
 msgctxt "female"
 msgid "%s%s ^*was blown up by %s%s%s^*'s grenade; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sprängdes av %s%s%s^*s grenade; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:455
 msgctxt "neuter"
 msgid "%s%s ^*was blown up by %s%s%s^*'s grenade; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*sprängdes av %s%s%s^*s grenade; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:456
 msgctxt "male"
 msgid "%s%s ^*was blown up"
-msgstr ""
+msgstr "%s%s ^*sprängdes"
 
 #: src/cgame/cg_event.cpp:456
 msgctxt "female"
 msgid "%s%s ^*was blown up"
-msgstr ""
+msgstr "%s%s ^*sprängdes"
 
 #: src/cgame/cg_event.cpp:456
 msgctxt "neuter"
 msgid "%s%s ^*was blown up"
-msgstr ""
+msgstr "%s%s ^*sprängdes"
 
 #: src/cgame/cg_event.cpp:460
 msgctxt "male"
 msgid "%s%s ^*was incinerated by %s%s%s^*'s firebomb"
-msgstr ""
+msgstr "%s%s ^*brändes till aska av %s%s%s^*s firebomb"
 
 #: src/cgame/cg_event.cpp:460
 msgctxt "female"
 msgid "%s%s ^*was incinerated by %s%s%s^*'s firebomb"
-msgstr ""
+msgstr "%s%s ^*brändes till aska av %s%s%s^*s firebomb"
 
 #: src/cgame/cg_event.cpp:460
 msgctxt "neuter"
 msgid "%s%s ^*was incinerated by %s%s%s^*'s firebomb"
-msgstr ""
+msgstr "%s%s ^*brändes till aska av %s%s%s^*s firebomb"
 
 #: src/cgame/cg_event.cpp:461
 msgctxt "male"
 msgid "%s%s ^*was incinerated by %s%s%s^*'s firebomb; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes till aska av %s%s%s^*s firebomb; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:461
 msgctxt "female"
 msgid "%s%s ^*was incinerated by %s%s%s^*'s firebomb; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes till aska av %s%s%s^*s firebomb; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:461
 msgctxt "neuter"
 msgid "%s%s ^*was incinerated by %s%s%s^*'s firebomb; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*brändes till aska av %s%s%s^*s firebomb; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:462
 msgctxt "male"
 msgid "%s%s ^*was incinerated"
-msgstr ""
+msgstr "%s%s ^*brändes till aska"
 
 #: src/cgame/cg_event.cpp:462
 msgctxt "female"
 msgid "%s%s ^*was incinerated"
-msgstr ""
+msgstr "%s%s ^*brändes till aska"
 
 #: src/cgame/cg_event.cpp:462
 msgctxt "neuter"
 msgid "%s%s ^*was incinerated"
-msgstr ""
+msgstr "%s%s ^*brändes till aska"
 
 #: src/cgame/cg_event.cpp:466
 msgctxt "male"
 msgid "%s%s ^*was gently nibbled by %s%s%s^*'s granger"
-msgstr ""
+msgstr "%s%s ^*naggades försiktigt av %s%s%s^*s granger"
 
 #: src/cgame/cg_event.cpp:466
 msgctxt "female"
 msgid "%s%s ^*was gently nibbled by %s%s%s^*'s granger"
-msgstr ""
+msgstr "%s%s ^*naggades försiktigt av %s%s%s^*s granger"
 
 #: src/cgame/cg_event.cpp:466
 msgctxt "neuter"
 msgid "%s%s ^*was gently nibbled by %s%s%s^*'s granger"
-msgstr ""
+msgstr "%s%s ^*naggades försiktigt av %s%s%s^*s granger"
 
 #: src/cgame/cg_event.cpp:467
 msgctxt "male"
 msgid "%s%s ^*was gently nibbled by %s%s%s^*'s granger; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*naggades försiktigt av %s%s%s^*s granger; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:467
 msgctxt "female"
 msgid "%s%s ^*was gently nibbled by %s%s%s^*'s granger; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*naggades försiktigt av %s%s%s^*s granger; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:467
 msgctxt "neuter"
 msgid "%s%s ^*was gently nibbled by %s%s%s^*'s granger; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*naggades försiktigt av %s%s%s^*s granger; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:471
 msgctxt "male"
 msgid "%s%s ^*was bitten by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*blev biten av %s%s%s"
 
 #: src/cgame/cg_event.cpp:471
 msgctxt "female"
 msgid "%s%s ^*was bitten by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*blev biten av %s%s%s"
 
 #: src/cgame/cg_event.cpp:471
 msgctxt "neuter"
 msgid "%s%s ^*was bitten by %s%s%s"
-msgstr ""
+msgstr "%s%s ^*blev biten av %s%s%s"
 
 #: src/cgame/cg_event.cpp:472
 msgctxt "male"
 msgid "%s%s ^*was bitten by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*blev biten av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:472
 msgctxt "female"
 msgid "%s%s ^*was bitten by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*blev biten av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:472
 msgctxt "neuter"
 msgid "%s%s ^*was bitten by %s%s%s^*; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*blev biten av %s%s%s^*; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:476
 msgctxt "male"
 msgid "%s%s ^*was sliced by %s%s%s^*'s mantis"
-msgstr ""
+msgstr "%s%s ^*skars sönder av %s%s%s^*s mantis"
 
 #: src/cgame/cg_event.cpp:476
 msgctxt "female"
 msgid "%s%s ^*was sliced by %s%s%s^*'s mantis"
-msgstr ""
+msgstr "%s%s ^*skars sönder av %s%s%s^*s mantis"
 
 #: src/cgame/cg_event.cpp:476
 msgctxt "neuter"
 msgid "%s%s ^*was sliced by %s%s%s^*'s mantis"
-msgstr ""
+msgstr "%s%s ^*skars sönder av %s%s%s^*s mantis"
 
 #: src/cgame/cg_event.cpp:477
 msgctxt "male"
 msgid "%s%s ^*was sliced by %s%s%s^*'s mantis; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*skars sönder av %s%s%s^*s mantis; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:477
 msgctxt "female"
 msgid "%s%s ^*was sliced by %s%s%s^*'s mantis; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*skars sönder av %s%s%s^*s mantis; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:477
 msgctxt "neuter"
 msgid "%s%s ^*was sliced by %s%s%s^*'s mantis; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*skars sönder av %s%s%s^*s mantis; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:481
 msgctxt "male"
 msgid "%s%s ^*was shredded by %s%s%s^*'s marauder"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s marauder"
 
 #: src/cgame/cg_event.cpp:481
 msgctxt "female"
 msgid "%s%s ^*was shredded by %s%s%s^*'s marauder"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s marauder"
 
 #: src/cgame/cg_event.cpp:481
 msgctxt "neuter"
 msgid "%s%s ^*was shredded by %s%s%s^*'s marauder"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s marauder"
 
 #: src/cgame/cg_event.cpp:482
 msgctxt "male"
 msgid "%s%s ^*was shredded by %s%s%s^*'s marauder; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s marauder; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:482
 msgctxt "female"
 msgid "%s%s ^*was shredded by %s%s%s^*'s marauder; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s marauder; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:482
 msgctxt "neuter"
 msgid "%s%s ^*was shredded by %s%s%s^*'s marauder; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s marauder; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:486
 msgctxt "male"
 msgid "%s%s ^*was electrocuted by %s%s%s^*'s marauder"
-msgstr ""
+msgstr "%s%s ^*elchockades av %s%s%s^*s marauder"
 
 #: src/cgame/cg_event.cpp:486
 msgctxt "female"
 msgid "%s%s ^*was electrocuted by %s%s%s^*'s marauder"
-msgstr ""
+msgstr "%s%s ^*elchockades av %s%s%s^*s marauder"
 
 #: src/cgame/cg_event.cpp:486
 msgctxt "neuter"
 msgid "%s%s ^*was electrocuted by %s%s%s^*'s marauder"
-msgstr ""
+msgstr "%s%s ^*elchockades av %s%s%s^*s marauder"
 
 #: src/cgame/cg_event.cpp:487
 msgctxt "male"
 msgid "%s%s ^*was electrocuted by %s%s%s^*'s marauder; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*elchockades av %s%s%s^*s marauder; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:487
 msgctxt "female"
 msgid "%s%s ^*was electrocuted by %s%s%s^*'s marauder; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*elchockades av %s%s%s^*s marauder; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:487
 msgctxt "neuter"
 msgid "%s%s ^*was electrocuted by %s%s%s^*'s marauder; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*elchockades av %s%s%s^*s marauder; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:491
 msgctxt "male"
 msgid "%s%s ^*was eviscerated by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*slets upp av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:491
 msgctxt "female"
 msgid "%s%s ^*was eviscerated by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*slets upp av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:491
 msgctxt "neuter"
 msgid "%s%s ^*was eviscerated by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*slets upp av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:492
 msgctxt "male"
 msgid "%s%s ^*was eviscerated by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets upp av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:492
 msgctxt "female"
 msgid "%s%s ^*was eviscerated by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets upp av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:492
 msgctxt "neuter"
 msgid "%s%s ^*was eviscerated by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets upp av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:496
 msgctxt "male"
 msgid "%s%s ^*was pounced upon by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*överrumplades av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:496
 msgctxt "female"
 msgid "%s%s ^*was pounced upon by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*överrumplades av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:496
 msgctxt "neuter"
 msgid "%s%s ^*was pounced upon by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*överrumplades av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:497
 msgctxt "male"
 msgid "%s%s ^*was pounced upon by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*överrumplades av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:497
 msgctxt "female"
 msgid "%s%s ^*was pounced upon by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*överrumplades av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:497
 msgctxt "neuter"
 msgid "%s%s ^*was pounced upon by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*överrumplades av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:501
 msgctxt "male"
 msgid "%s%s ^*was barbed by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*genomborrades av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:501
 msgctxt "female"
 msgid "%s%s ^*was barbed by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*genomborrades av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:501
 msgctxt "neuter"
 msgid "%s%s ^*was barbed by %s%s%s^*'s dragoon"
-msgstr ""
+msgstr "%s%s ^*genomborrades av %s%s%s^*s dragoon"
 
 #: src/cgame/cg_event.cpp:502
 msgctxt "male"
 msgid "%s%s ^*was barbed by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*genomborrades av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:502
 msgctxt "female"
 msgid "%s%s ^*was barbed by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*genomborrades av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:502
 msgctxt "neuter"
 msgid "%s%s ^*was barbed by %s%s%s^*'s dragoon; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*genomborrades av %s%s%s^*s dragoon; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:503
 msgctxt "male"
 msgid "%s%s ^*was barbed"
-msgstr ""
+msgstr "%s%s ^*genomborrades"
 
 #: src/cgame/cg_event.cpp:503
 msgctxt "female"
 msgid "%s%s ^*was barbed"
-msgstr ""
+msgstr "%s%s ^*genomborrades"
 
 #: src/cgame/cg_event.cpp:503
 msgctxt "neuter"
 msgid "%s%s ^*was barbed"
-msgstr ""
+msgstr "%s%s ^*genomborrades"
 
 #: src/cgame/cg_event.cpp:507
 msgctxt "male"
 msgid "%s%s ^*was mauled by %s%s%s^*'s tyrant"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s tyrant"
 
 #: src/cgame/cg_event.cpp:507
 msgctxt "female"
 msgid "%s%s ^*was mauled by %s%s%s^*'s tyrant"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s tyrant"
 
 #: src/cgame/cg_event.cpp:507
 msgctxt "neuter"
 msgid "%s%s ^*was mauled by %s%s%s^*'s tyrant"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s tyrant"
 
 #: src/cgame/cg_event.cpp:508
 msgctxt "male"
 msgid "%s%s ^*was mauled by %s%s%s^*'s tyrant; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s tyrant; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:508
 msgctxt "female"
 msgid "%s%s ^*was mauled by %s%s%s^*'s tyrant; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s tyrant; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:508
 msgctxt "neuter"
 msgid "%s%s ^*was mauled by %s%s%s^*'s tyrant; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*slets sönder av %s%s%s^*s tyrant; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:512
 msgctxt "male"
 msgid "%s%s ^*should have gotten out of the way of %s%s%s^*'s tyrant"
-msgstr ""
+msgstr "%s%s ^*borde ha flyttat sig undan %s%s%s^*s tyrant"
 
 #: src/cgame/cg_event.cpp:512
 msgctxt "female"
 msgid "%s%s ^*should have gotten out of the way of %s%s%s^*'s tyrant"
-msgstr ""
+msgstr "%s%s ^*borde ha flyttat sig undan %s%s%s^*s tyrant"
 
 #: src/cgame/cg_event.cpp:512
 msgctxt "neuter"
 msgid "%s%s ^*should have gotten out of the way of %s%s%s^*'s tyrant"
-msgstr ""
+msgstr "%s%s ^*borde ha flyttat sig undan %s%s%s^*s tyrant"
 
 #: src/cgame/cg_event.cpp:513
 msgctxt "male"
@@ -4408,6 +4497,7 @@ msgid ""
 "%s%s ^*should have gotten out of the way of %s%s%s^*'s tyrant; %s%s%s^* "
 "assisted"
 msgstr ""
+"%s%s ^*borde ha flyttat sig undan %s%s%s^*s tyrant; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:513
 msgctxt "female"
@@ -4415,6 +4505,7 @@ msgid ""
 "%s%s ^*should have gotten out of the way of %s%s%s^*'s tyrant; %s%s%s^* "
 "assisted"
 msgstr ""
+"%s%s ^*borde ha flyttat sig undan %s%s%s^*s tyrant; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:513
 msgctxt "neuter"
@@ -4422,69 +4513,76 @@ msgid ""
 "%s%s ^*should have gotten out of the way of %s%s%s^*'s tyrant; %s%s%s^* "
 "assisted"
 msgstr ""
+"%s%s ^*borde ha flyttat sig undan %s%s%s^*s tyrant; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:518
 msgctxt "male"
 msgid "%s%s ^*was crushed under %s%s%s^*'s weight"
-msgstr ""
+msgstr "%s%s ^*krossades under %s%s%s^*s weight"
 
 #: src/cgame/cg_event.cpp:518
 msgctxt "female"
 msgid "%s%s ^*was crushed under %s%s%s^*'s weight"
-msgstr ""
+msgstr "%s%s ^*krossades under %s%s%s^*s weight"
 
 #: src/cgame/cg_event.cpp:518
 msgctxt "neuter"
 msgid "%s%s ^*was crushed under %s%s%s^*'s weight"
-msgstr ""
+msgstr "%s%s ^*krossades under %s%s%s^*s weight"
 
 #: src/cgame/cg_event.cpp:519
 msgctxt "male"
 msgid "%s%s ^*was crushed under %s%s%s^*'s weight; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*krossades under %s%s%s^*s weight; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:519
 msgctxt "female"
 msgid "%s%s ^*was crushed under %s%s%s^*'s weight; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*krossades under %s%s%s^*s weight; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:519
 msgctxt "neuter"
 msgid "%s%s ^*was crushed under %s%s%s^*'s weight; %s%s%s^* assisted"
-msgstr ""
+msgstr "%s%s ^*krossades under %s%s%s^*s weight; %s%s%s^* assisterade"
 
 #: src/cgame/cg_event.cpp:523
 msgctxt "male"
 msgid "%s%s ^*should have used a medkit against %s%s%s^*'s poison"
-msgstr ""
+msgstr "%s%s ^*borde ha använt ett sjukvårdskit mot %s%s%s^*s poison"
 
 #: src/cgame/cg_event.cpp:523
 msgctxt "female"
 msgid "%s%s ^*should have used a medkit against %s%s%s^*'s poison"
-msgstr ""
+msgstr "%s%s ^*borde ha använt ett sjukvårdskit mot %s%s%s^*s poison"
 
 #: src/cgame/cg_event.cpp:523
 msgctxt "neuter"
 msgid "%s%s ^*should have used a medkit against %s%s%s^*'s poison"
-msgstr ""
+msgstr "%s%s ^*borde ha använt ett sjukvårdskit mot %s%s%s^*s poison"
 
 #: src/cgame/cg_event.cpp:524
 msgctxt "male"
 msgid ""
 "%s%s ^*should have used a medkit against %s%s%s^*'s poison; %s%s%s^* assisted"
 msgstr ""
+"%s%s ^*borde ha använt ett sjukvårdskit mot %s%s%s^*s poison; %s%s%s^* "
+"assisterade"
 
 #: src/cgame/cg_event.cpp:524
 msgctxt "female"
 msgid ""
 "%s%s ^*should have used a medkit against %s%s%s^*'s poison; %s%s%s^* assisted"
 msgstr ""
+"%s%s ^*borde ha använt ett sjukvårdskit mot %s%s%s^*s poison; %s%s%s^* "
+"assisterade"
 
 #: src/cgame/cg_event.cpp:524
 msgctxt "neuter"
 msgid ""
 "%s%s ^*should have used a medkit against %s%s%s^*'s poison; %s%s%s^* assisted"
 msgstr ""
+"%s%s ^*borde ha använt ett sjukvårdskit mot %s%s%s^*s poison; %s%s%s^* "
+"assisterade"
 
 #: src/cgame/cg_event.cpp:528
 msgctxt "male"
@@ -4708,11 +4806,11 @@ msgstr "Ritar glada ansikten…"
 
 #: src/cgame/cg_main.cpp:502
 msgid "Sharpening the aliens' claws…"
-msgstr ""
+msgstr "Slipar utomjordingarnas klor…"
 
 #: src/cgame/cg_main.cpp:502
 msgid "Overloading lucifer cannons…"
-msgstr ""
+msgstr "Överbelastar luciferkanoner…"
 
 #: src/cgame/cg_main.cpp:506
 msgid "Unwrapping jetpacks…"
@@ -4724,7 +4822,7 @@ msgstr "Spinner silke till hårkorsen…"
 
 #: src/cgame/cg_main.cpp:510
 msgid "Adding turret spam…"
-msgstr ""
+msgstr "Lägger till tornspam…"
 
 #: src/cgame/cg_main.cpp:510
 msgid "Awakening the overmind…"
@@ -5178,20 +5276,25 @@ msgid ""
 "You must be near a powered Armoury in order to purchase weapons, upgrades or "
 "ammunition."
 msgstr ""
+"Du måste vara nära ett strömförsörjt vapenförråd för att köpa vapen, "
+"uppgraderingar eller ammunition."
 
 #: src/cgame/cg_servercmds.cpp:625
 msgid "You must be near a powered Armoury"
-msgstr ""
+msgstr "Du måste vara nära ett strömförsörjt vapenförråd"
 
 #: src/cgame/cg_servercmds.cpp:629
 msgid ""
 "You must be near a Reactor, a Drill or a powered Armoury in order to "
 "purchase energy ammunition."
 msgstr ""
+"Du måste vara nära en reaktor, en borr eller ett strömförsörjt vapenförråd "
+"för att köpa energiammunition."
 
 #: src/cgame/cg_servercmds.cpp:631
 msgid "You must be near a Reactor, a Drill or a powered Armoury"
 msgstr ""
+"Du måste vara nära en reaktor, en borr eller ett strömförsörjt vapenförråd"
 
 #: src/cgame/cg_servercmds.cpp:635
 msgid "There is not enough room here to change armour."
@@ -5205,11 +5308,11 @@ msgstr "För lite utrymme för att byta rustning här."
 msgid ""
 "You are not allowed to buy or sell weapons until your build timer has "
 "expired."
-msgstr ""
+msgstr "Du får inte köpa eller sälja vapen förrän byggtiden har löpt ut."
 
 #: src/cgame/cg_servercmds.cpp:642
 msgid "You can not buy or sell weapons until your build timer expires"
-msgstr ""
+msgstr "Du kan inte köpa eller sälja vapen förrän byggtiden har löpt ut"
 
 #: src/cgame/cg_servercmds.cpp:647
 msgid "You must be dead to use the class command"
@@ -5310,7 +5413,7 @@ msgstr "Du kan inte utvecklas förrän byggtiden har löpt ut"
 
 #: src/cgame/cg_servercmds.cpp:712
 msgid "Wait a second after attacking or evolving"
-msgstr ""
+msgstr "Vänta en sekund efter en attack eller utveckling"
 
 #: src/cgame/cg_servercmds.cpp:720
 #, c-format
@@ -5380,23 +5483,23 @@ msgstr "Huka dig"
 
 #: src/cgame/cg_tutorial.cpp:48
 msgid "Primary Attack"
-msgstr ""
+msgstr "Primär attack"
 
 #: src/cgame/cg_tutorial.cpp:49
 msgid "Secondary Attack"
-msgstr ""
+msgstr "Sekundär attack"
 
 #: src/cgame/cg_tutorial.cpp:50
 msgid "Tertiary Attack"
-msgstr ""
+msgstr "Tertiär attack"
 
 #: src/cgame/cg_tutorial.cpp:51
 msgid "Reload"
-msgstr ""
+msgstr "Ladda om"
 
 #: src/cgame/cg_tutorial.cpp:52
 msgid "Use Medkit"
-msgstr ""
+msgstr "Använd sjukvårdskit"
 
 #: src/cgame/cg_tutorial.cpp:53
 msgid "Use Structure/Evolve"
@@ -5404,11 +5507,11 @@ msgstr "Använd byggnad/utvecklas"
 
 #: src/cgame/cg_tutorial.cpp:54
 msgid "Deconstruct Structure"
-msgstr ""
+msgstr "Demontera byggnad"
 
 #: src/cgame/cg_tutorial.cpp:55
 msgid "Next Weapon"
-msgstr ""
+msgstr "Nästa vapen"
 
 #: src/cgame/cg_tutorial.cpp:56
 msgid "Global chat"
@@ -5432,7 +5535,7 @@ msgstr "Växla meny"
 
 #: src/cgame/cg_tutorial.cpp:61
 msgid "Throw a grenade"
-msgstr ""
+msgstr "Kasta en granat"
 
 #: src/cgame/cg_tutorial.cpp:106
 msgid "SHIFT-ESCAPE"
@@ -5460,43 +5563,44 @@ msgstr "”%s” (inte tilldelad)"
 #: src/cgame/cg_tutorial.cpp:178
 #, c-format
 msgid "Press %s to place the %s."
-msgstr ""
+msgstr "Tryck på %s för att placera %s."
 
 #: src/cgame/cg_tutorial.cpp:181
 #, c-format
 msgid "Press %s to cancel placing the %s."
-msgstr ""
+msgstr "Tryck på %s för att avbryta placeringen av %s."
 
 #: src/cgame/cg_tutorial.cpp:186
 #, c-format
 msgid "Press %s to build a structure."
-msgstr ""
+msgstr "Tryck på %s för att bygga en byggnad."
 
 #: src/cgame/cg_tutorial.cpp:196
 #, c-format
 msgid "Press %s to unmark this structure for replacement."
-msgstr ""
+msgstr "Tryck på %s för att avmarkera byggnaden för ersättning."
 
 #: src/cgame/cg_tutorial.cpp:201
 #, c-format
 msgid "Press %s to mark this structure for replacement."
-msgstr ""
+msgstr "Tryck på %s för att markera byggnaden för ersättning."
 
 #: src/cgame/cg_tutorial.cpp:205
 #, c-format
 msgid "Hold %s to deconstruct this structure."
-msgstr ""
+msgstr "Håll ned %s för att demontera byggnaden."
 
 #: src/cgame/cg_tutorial.cpp:221 src/cgame/cg_tutorial.cpp:261
 #: src/cgame/cg_tutorial.cpp:320
 #, c-format
 msgid "Press %s to swipe."
-msgstr ""
+msgstr "Tryck på %s för att svepa."
 
 #: src/cgame/cg_tutorial.cpp:227
 #, c-format
 msgid "Press %s to spit. Spit can slow humans and remove fire."
 msgstr ""
+"Tryck på %s för att spotta. Spott kan sakta ner människor och släcka eld."
 
 #: src/cgame/cg_tutorial.cpp:230 src/cgame/cg_tutorial.cpp:250
 #: src/cgame/cg_tutorial.cpp:267
@@ -5506,26 +5610,26 @@ msgstr "Tryck på %s för att gå på väggar."
 
 #: src/cgame/cg_tutorial.cpp:244
 msgid "Touch humans to damage them."
-msgstr ""
+msgstr "Skada människor genom att vidröra dem."
 
 #: src/cgame/cg_tutorial.cpp:247
 msgid "Aim at their heads to cause more damage."
-msgstr ""
+msgstr "Sikta på huvudet för att göra mer skada."
 
 #: src/cgame/cg_tutorial.cpp:264
 #, c-format
 msgid "Press %s to lunge."
-msgstr ""
+msgstr "Tryck på %s för att kasta dig framåt."
 
 #: src/cgame/cg_tutorial.cpp:278 src/cgame/cg_tutorial.cpp:298
 #, c-format
 msgid "Press %s to bite."
-msgstr ""
+msgstr "Tryck på %s för att bitas."
 
 #: src/cgame/cg_tutorial.cpp:283
 #, c-format
 msgid "Press %s to invoke an electrical attack."
-msgstr ""
+msgstr "Tryck på %s för att utlösa en elektrisk attack."
 
 #: src/cgame/cg_tutorial.cpp:287
 #, c-format
@@ -5535,17 +5639,17 @@ msgstr "Håll ned %s och rör sedan vid en vägg för att göra ett vägghopp."
 #: src/cgame/cg_tutorial.cpp:303
 #, c-format
 msgid "Press %s to launch a barb."
-msgstr ""
+msgstr "Tryck på %s för att skjuta en tagg."
 
 #: src/cgame/cg_tutorial.cpp:307
 #, c-format
 msgid "Hold down and release %s to pounce."
-msgstr ""
+msgstr "Håll ner och släpp %s för att göra ett språng."
 
 #: src/cgame/cg_tutorial.cpp:323
 #, c-format
 msgid "Hold down %s while moving forwards to trample."
-msgstr ""
+msgstr "Håll ner %s medan du rör dig framåt för att trampa."
 
 #: src/cgame/cg_tutorial.cpp:344 src/cgame/cg_tutorial.cpp:597
 #, c-format
@@ -5554,57 +5658,57 @@ msgstr "Tryck på %s för att visa taktikmenyn för botar."
 
 #: src/cgame/cg_tutorial.cpp:352
 msgid "Find an Armoury, Drill or Reactor for more ammo."
-msgstr ""
+msgstr "Hitta ett vapenförråd, en borr eller en reaktor för mer ammunition."
 
 #: src/cgame/cg_tutorial.cpp:357
 msgid "Find an Armoury for more ammo."
-msgstr ""
+msgstr "Hitta ett vapenförråd för mer ammunition."
 
 #: src/cgame/cg_tutorial.cpp:372 src/cgame/cg_tutorial.cpp:377
 #: src/cgame/cg_tutorial.cpp:393
 #, c-format
 msgid "Press %s to fire the %s."
-msgstr ""
+msgstr "Tryck på %s för att avfyra %s."
 
 #: src/cgame/cg_tutorial.cpp:380
 #, c-format
 msgid "Hold %s to zoom."
-msgstr ""
+msgstr "Håll ner %s för att zooma."
 
 #: src/cgame/cg_tutorial.cpp:385
 #, c-format
 msgid "Hold %s to activate the %s."
-msgstr ""
+msgstr "Håll ner %s för att aktivera %s."
 
 #: src/cgame/cg_tutorial.cpp:390
 #, c-format
 msgid "Hold and release %s to fire a charged shot."
-msgstr ""
+msgstr "Håll ner och släpp %s för att avfyra ett laddat skott."
 
 #: src/cgame/cg_tutorial.cpp:417
 #, c-format
 msgid "Press %s to throw the %s."
-msgstr ""
+msgstr "Tryck på %s för att kasta %s."
 
 #: src/cgame/cg_tutorial.cpp:426 src/cgame/cg_tutorial.cpp:455
 #, c-format
 msgid "Press %s to use the %s."
-msgstr ""
+msgstr "Tryck på %s för att använda %s."
 
 #: src/cgame/cg_tutorial.cpp:432
 #, c-format
 msgid "Hold %s to use the Jetpack."
-msgstr ""
+msgstr "Håll ned %s för att använda jetpacket."
 
 #: src/cgame/cg_tutorial.cpp:440
 #, c-format
 msgid "Press %s to use your Medkit."
-msgstr ""
+msgstr "Tryck på %s för att använda sjukvårdskitet."
 
 #: src/cgame/cg_tutorial.cpp:447
 #, c-format
 msgid "Press %s to buy equipment upgrades at the Armoury."
-msgstr ""
+msgstr "Tryck på %s för att köpa utrustningsuppgraderingar i vapenförrådet."
 
 #: src/cgame/cg_tutorial.cpp:460
 #, c-format
@@ -6028,7 +6132,7 @@ msgstr "Omröstningen misslyckades ($1$ — $2$; $3$% krävs)"
 #: src/sgame/sg_votes.cpp:893
 #, c-format
 msgid "Team vote failed ($1$ — $2$; $3$% needed)"
-msgstr "Lagomröstningen misslyckades ($1$ — $2$; $3$% krävs)"
+msgstr "Lagets omröstning misslyckades ($1$ — $2$; $3$% krävs)"
 
 #: src/shared/bg_misc.cpp:2487
 msgid "spectator"

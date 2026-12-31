@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-31 19:13+0000\n"
+"PO-Revision-Date: 2026-12-31 19:15+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -1052,7 +1052,7 @@ msgstr "Exponering"
 
 #: ui/options_graphics.rml:112
 msgid "World brightness level."
-msgstr "Världens ljusstyrka."
+msgstr "Ljusstyrka i spelvärlden."
 
 #: ui/options_graphics.rml:115 ui/options_graphics.rml:125
 #: ui/options_graphics.rml:313 ui/options_graphics.rml:440
@@ -1066,7 +1066,7 @@ msgstr "Gamma"
 
 #: ui/options_graphics.rml:121
 msgid "Ugly method for increasing brightness."
-msgstr "Grov metod för att öka ljusstyrkan."
+msgstr "En ful metod för att öka ljusstyrkan."
 
 #: ui/options_graphics.rml:121
 msgid "Obsolete."
@@ -1218,11 +1218,11 @@ msgstr "Begränsa bildstorleken för att spara minne."
 
 #: ui/options_graphics.rml:205
 msgid "No smaller than screen"
-msgstr "Inte mindre än skärmen"
+msgstr "Inte mindre än bildskärmen"
 
 #: ui/options_graphics.rml:206
 msgid "No larger than screen"
-msgstr "Inte större än skärmen"
+msgstr "Inte större än bildskärmen"
 
 #: ui/options_graphics.rml:208
 msgid "Menu image size limit"
@@ -1242,14 +1242,14 @@ msgstr "Använd pixelbuffertar med hög precision för att minska färgbandning.
 
 #: ui/options_graphics.rml:219
 msgid "Use bindless textures if possible"
-msgstr "Använd texturer utan bindning om möjligt"
+msgstr "Använd bindningsfria texturer om möjligt"
 
 #: ui/options_graphics.rml:221
 msgid ""
 "Use bindless textures if supported by hardware/driver. This might improve "
 "performance."
 msgstr ""
-"Använd texturer utan bindning om maskinvaran och drivrutinen stöder det. Det "
+"Använd bindningsfria texturer om maskinvaran och drivrutinen stöder det. Det "
 "kan förbättra prestandan."
 
 #: ui/options_graphics.rml:221 ui/options_graphics.rml:271
@@ -1325,7 +1325,7 @@ msgstr "Deluxemappning"
 
 #: ui/options_graphics.rml:266
 msgid "Light direction based on baked textures."
-msgstr "Ljusriktning baserad på förberäknade texturer."
+msgstr "Ljusriktningen baseras på förberäknade texturer."
 
 #: ui/options_graphics.rml:269
 msgid "Relief mapping"
@@ -1447,7 +1447,7 @@ msgstr "Simulera ljusets brytning i kraftig hetta."
 
 #: ui/options_graphics.rml:351
 msgid "Screen space ambient occlusion (SSAO)"
-msgstr "Omgivningsskuggning i skärmutrymmet (SSAO)"
+msgstr "Omgivningsocklusion i skärmutrymmet (SSAO)"
 
 #: ui/options_graphics.rml:353
 msgid "Simulate dark corners."
@@ -4842,7 +4842,7 @@ msgstr "Anpassar hjälmar…"
 
 #: src/cgame/cg_main.cpp:522
 msgid "Compiling GLSL shaders (please be patient)…"
-msgstr "Kompilerar GLSL-skuggningar (vänta en stund)…"
+msgstr "Kompilerar GLSL-skuggningsprogram (vänta en stund)…"
 
 #: src/cgame/cg_main.cpp:526
 msgid "Surveying the map…"

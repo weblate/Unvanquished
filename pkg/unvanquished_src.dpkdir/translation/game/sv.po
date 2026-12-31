@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-31 19:11+0000\n"
+"PO-Revision-Date: 2026-12-31 19:13+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -682,7 +682,7 @@ msgstr "Du kan också titta på spelet utan att delta."
 
 #: ui/ingame_teamselect.rml:67 ui/menu_ingame.rml:32
 msgid "Spectate"
-msgstr "Titta på"
+msgstr "Bli åskådare"
 
 #: ui/ingame_vsaymenu.rml:78
 msgid "Vsay"
@@ -1878,8 +1878,8 @@ msgstr "Växla läge för väggklättring"
 #: ui/options_movements_cosmetic.rml:27 ui/options_movements_cosmetic.rml:32
 msgid "Tap key instead of hold key to activate."
 msgstr ""
-"Tryck kort på tangenten i stället för att hålla den nedtryckt för att "
-"aktivera."
+"Aktivera genom att trycka kort på tangenten i stället för att hålla den "
+"nedtryckt."
 
 #: ui/options_movements_cosmetic.rml:30
 msgid "Sprint toggles"
@@ -4969,7 +4969,7 @@ msgstr "Du står först i kön för återkomst"
 #: src/cgame/cg_rocket_draw.cpp:2634
 #, c-format
 msgid "You are at position %d in the spawn queue"
-msgstr "Du är på plats %d i kön för att återinträda"
+msgstr "Du står på plats %d i kön för återkomst"
 
 #: src/cgame/cg_rocket_draw.cpp:2674
 msgid "There are no spawns remaining"
@@ -5723,12 +5723,12 @@ msgstr "Tryck på %s för att huka dig."
 #: src/cgame/cg_tutorial.cpp:478
 #, c-format
 msgid "Press %s to leave spawn queue."
-msgstr "Tryck på %s för att lämna kön."
+msgstr "Tryck på %s för att lämna kön för återkomst."
 
 #: src/cgame/cg_tutorial.cpp:483
 #, c-format
 msgid "Press %s to spawn."
-msgstr "Tryck på %s för att återinträda."
+msgstr "Tryck på %s för att träda in i spelet."
 
 #: src/cgame/cg_tutorial.cpp:489
 #, c-format

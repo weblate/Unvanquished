@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2026-12-31 19:15+0000\n"
+"PO-Revision-Date: 2027-01-01 07:16+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -4973,14 +4973,14 @@ msgstr "Du står på plats %d i kön för återkomst"
 
 #: src/cgame/cg_rocket_draw.cpp:2674
 msgid "There are no spawns remaining"
-msgstr "Inga återkomstplatser återstår"
+msgstr "Inga återkomstpunkter återstår"
 
 #: src/cgame/cg_rocket_draw.cpp:2678
 #, c-format
 msgid "There is %d spawn remaining"
 msgid_plural "There are %d spawns remaining"
-msgstr[0] "Det finns %d startpunkt kvar"
-msgstr[1] "Det finns %d startpunkter kvar"
+msgstr[0] "Det finns %d återkomstpunkt kvar"
+msgstr[1] "Det finns %d återkomstpunkter kvar"
 
 #: src/cgame/cg_rocket_draw.cpp:3227
 #, c-format

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2027-01-01 18:05+0000\n"
+"PO-Revision-Date: 2027-01-01 18:29+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -6127,12 +6127,12 @@ msgstr "Lagomröstningen gick igenom ($1$ — $2$)"
 #: src/sgame/sg_votes.cpp:892
 #, c-format
 msgid "Vote failed ($1$ — $2$; $3$% needed)"
-msgstr "Omröstningen misslyckades ($1$ — $2$; $3$% krävs)"
+msgstr "Omröstningen misslyckades ($1$ — $2$; kravet på $3$ % nåddes inte)"
 
 #: src/sgame/sg_votes.cpp:893
 #, c-format
 msgid "Team vote failed ($1$ — $2$; $3$% needed)"
-msgstr "Lagets omröstning misslyckades ($1$ — $2$; $3$% krävs)"
+msgstr "Lagets omröstning misslyckades ($1$ — $2$; kravet på $3$ % nåddes inte)"
 
 #: src/shared/bg_misc.cpp:2487
 msgid "spectator"

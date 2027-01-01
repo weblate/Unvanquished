@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-17 16:59+0200\n"
-"PO-Revision-Date: 2027-01-01 07:16+0000\n"
+"PO-Revision-Date: 2027-01-01 18:05+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/unvanquished/"
@@ -286,9 +286,9 @@ msgid ""
 "(leech and drill) and unique structures ([overmind] overmind and [reactor] "
 "reactor) are NOT affected by the lack of BPs."
 msgstr ""
-"Återkomstbyggnader ([egg] ägg och [telenode] telenoder), gruvstrukturer "
-"(leech och borr) och unika strukturer ([overmind] överintelligensen och "
-"[reactor] reaktorn) påverkas INTE av brist på byggpoäng."
+"Spawnbyggnader ([egg] ägg och [telenode] telenoder), gruvstrukturer (leech "
+"och borr) och unika strukturer ([overmind] överintelligensen och [reactor] "
+"reaktorn) påverkas INTE av brist på byggpoäng."
 
 #: ui/help_gameplay.rml:73
 msgid "Mining structures"
@@ -1309,7 +1309,7 @@ msgstr "Himmel"
 
 #: ui/options_graphics.rml:256
 msgid "Draw the sky."
-msgstr "Rita himlen."
+msgstr "Visa himlen."
 
 #: ui/options_graphics.rml:259
 msgid "Normal mapping"
@@ -1349,7 +1349,7 @@ msgstr "Fysikbaserad mappning"
 
 #: ui/options_graphics.rml:281
 msgid "Material appearance based on physical approximations."
-msgstr "Materialens utseende baserat på fysikaliska approximationer."
+msgstr "Återger materialens utseende utifrån fysikaliska approximationer."
 
 #: ui/options_graphics.rml:289 ui/options_graphics.rml:291
 msgid "Reflections"
@@ -1402,7 +1402,7 @@ msgstr "Aldrig"
 
 #: ui/options_graphics.rml:320
 msgid "Cache on disk"
-msgstr "Cacha på disk"
+msgstr "Cachelagra på disk"
 
 #: ui/options_graphics.rml:321
 msgid "Always rebuild"
@@ -1410,7 +1410,7 @@ msgstr "Bygg alltid om"
 
 #: ui/options_graphics.rml:323
 msgid "Static reflection cubemaps autobuild"
-msgstr "Automatiskt bygge av kubkartor för statiska reflektioner"
+msgstr "Automatisk generering av kubkartor för statiska reflektioner"
 
 #: ui/options_graphics.rml:324
 msgid "Automatically build/load/save reflection cubemaps."
@@ -1459,7 +1459,7 @@ msgstr "Ytmärken"
 
 #: ui/options_graphics.rml:358
 msgid "Draw marks (such as bullet holes or creep) on surfaces"
-msgstr "Rita märken, till exempel kulhål eller creep, på ytor."
+msgstr "Visa ytmärken, till exempel kulhål eller creep."
 
 #: ui/options_graphics.rml:361
 msgid "Particle physics"
@@ -2459,11 +2459,11 @@ msgstr "Dretchar kan knuffas undan genom att angripa dem."
 
 #: ui/server_setup.rml:86
 msgid "Anti spawn-block"
-msgstr "Förhindra blockering vid återkomst"
+msgstr "Förhindra blockering av spawnpunkter"
 
 #: ui/server_setup.rml:87
 msgid "Push slow people away from spawns."
-msgstr "Knuffa undan långsamma spelare från återkomstplatser."
+msgstr "Knuffa undan långsamma spelare från spawnpunkter."
 
 #: ui/server_setup.rml:93
 msgid "Momentum"
@@ -2851,9 +2851,9 @@ msgid ""
 "Building more will reduce the spawn queue.\n"
 "If all are destroyed, new aliens cannot spawn."
 msgstr ""
-"Utomjordingarnas återkomstbyggnad.\n"
-"Fler ägg förkortar kön för återkomst.\n"
-"Om alla förstörs kan inga nya utomjordingar återkomma."
+"Utomjordingarnas spawnbyggnad.\n"
+"Fler ägg förkortar spawnkön.\n"
+"Om alla förstörs kan inga nya utomjordingar spawna."
 
 #: configs/buildables/hive.attr.cfg:2
 msgid "Hive"
@@ -2976,9 +2976,9 @@ msgid ""
 "Building more will reduce the spawn queue.\n"
 "If all are destroyed, new humans cannot spawn."
 msgstr ""
-"Människornas återkomstbyggnad.\n"
-"Fler telenoder förkortar kön för återkomst.\n"
-"Om alla förstörs kan inga nya människor återkomma."
+"Människornas spawnbyggnad.\n"
+"Fler telenoder förkortar spawnkön.\n"
+"Om alla förstörs kan inga nya människor spawna."
 
 #: configs/buildables/trapper.attr.cfg:2
 msgid "Trapper"
@@ -4964,16 +4964,16 @@ msgstr "Flankering, bakom dig!"
 
 #: src/cgame/cg_rocket_draw.cpp:2630
 msgid "You are at the front of the spawn queue"
-msgstr "Du står först i kön för återkomst"
+msgstr "Du står först i spawnkön"
 
 #: src/cgame/cg_rocket_draw.cpp:2634
 #, c-format
 msgid "You are at position %d in the spawn queue"
-msgstr "Du står på plats %d i kön för återkomst"
+msgstr "Du står på plats %d i spawnkön"
 
 #: src/cgame/cg_rocket_draw.cpp:2674
 msgid "There are no spawns remaining"
-msgstr "Inga återkomstpunkter återstår"
+msgstr "Inga spawnpunkter återstår"
 
 #: src/cgame/cg_rocket_draw.cpp:2678
 #, c-format
@@ -5145,12 +5145,12 @@ msgid ""
 "This action would remove your team's last spawn point, which often quickly "
 "results in a loss. Try building more spawns."
 msgstr ""
-"Det här skulle ta bort lagets sista återkomstpunkt, vilket ofta snabbt leder "
-"till förlust. Försök bygga fler återkomstpunkter."
+"Det här skulle ta bort lagets sista spawnpunkt, vilket ofta snabbt leder "
+"till förlust. Försök bygga fler spawnpunkter."
 
 #: src/cgame/cg_servercmds.cpp:550
 msgid "You may not deconstruct the last spawn"
-msgstr "Du får inte demontera den sista återkomstpunkten"
+msgstr "Du får inte demontera den sista spawnpunkten"
 
 #: src/cgame/cg_servercmds.cpp:554
 msgid ""
@@ -5431,7 +5431,7 @@ msgstr "Okänd klass"
 #: src/cgame/cg_servercmds.cpp:733
 #, c-format
 msgid "You cannot spawn as a %s"
-msgstr "Du kan inte återinträda som %s"
+msgstr "Du kan inte spawna som %s"
 
 #: src/cgame/cg_servercmds.cpp:738
 #, c-format
@@ -5723,12 +5723,12 @@ msgstr "Tryck på %s för att huka dig."
 #: src/cgame/cg_tutorial.cpp:478
 #, c-format
 msgid "Press %s to leave spawn queue."
-msgstr "Tryck på %s för att lämna kön för återkomst."
+msgstr "Tryck på %s för att lämna spawnkön."
 
 #: src/cgame/cg_tutorial.cpp:483
 #, c-format
 msgid "Press %s to spawn."
-msgstr "Tryck på %s för att träda in i spelet."
+msgstr "Tryck på %s för att spawna."
 
 #: src/cgame/cg_tutorial.cpp:489
 #, c-format
